@@ -1,0 +1,20 @@
+{
+  "id": "elbeleidy2022chidc",
+  "title": "Improving Teleoperation Interfaces to Support Therapists in Robot-Assisted Therapy",
+  "type": "doctoral-consortium",
+  "authors": [
+    "Saad Elbeleidy"
+  ],
+  "venue": "Doctoral Consortium of the ACM CHI Conference on Human Factors in Computing Systems (CHI ’22 DC)",
+  "venueShort": "CHI DC",
+  "year": 2022,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2022chi-dc/"
+  },
+  "bibtex": "@inproceedings{elbeleidy2022improving,\n  author    = {Elbeleidy, Saad},\n  title     = {Improving Teleoperation Interfaces to Support Therapists in Robot-Assisted Therapy},\n  booktitle = {Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems (CHI EA '22)},\n  year      = {2022}\n}",
+  "order": 17
+}

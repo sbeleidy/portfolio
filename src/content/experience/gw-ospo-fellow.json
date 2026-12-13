@@ -1,0 +1,28 @@
+{
+  "id": "gw-ospo-fellow",
+  "role": "Inaugural OSPO Fellow",
+  "organization": "George Washington University Open Source Program Office",
+  "organizationUrl": "https://ospo.gwu.edu",
+  "period": "2026",
+  "lenses": [
+    "Research",
+    "Leadership"
+  ],
+  "summary": "Member of the inaugural cohort of GW OSPO Fellows promoting modular open-source software practices across university research and community robotics.",
+  "highlights": [
+    "Presented \"Peerbots & Vizij: Embracing Modular Open Source Technologies in an Open Source System\" at GW OSCON 2026.",
+    "Co-hosted the GW Innovation Center Halloween Robot Challenge with Peerbots and GW OSPO."
+  ],
+  "links": [
+    {
+      "label": "GW OSPO",
+      "href": "https://ospo.gwu.edu"
+    },
+    {
+      "label": "OSCON 2026",
+      "href": "https://ospo.gwu.edu/open-source-conference-2026"
+    }
+  ],
+  "hidden": false,
+  "order": 5
+}

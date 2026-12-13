@@ -1,0 +1,23 @@
+{
+  "id": "vizij-retico",
+  "name": "Vizij ReTiCo",
+  "role": "Creator & Lead Developer",
+  "section": "work",
+  "description": "Real-time bridge connecting the ReTiCo incremental spoken-dialogue framework (Python) to a Vizij web robot face (React/TS over Rust/WASM), streaming turn-taking, backchannels, nods, lip-sync, emotion, and gaze over WebSockets.",
+  "tags": [
+    "Open Source",
+    "Spoken Dialogue",
+    "ReTiCo"
+  ],
+  "links": [
+    {
+      "label": "Live Demo",
+      "href": "https://vizij-retico-86159759255.us-central1.run.app"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/vizij-ai/vizij-retico"
+    }
+  ],
+  "order": 10
+}

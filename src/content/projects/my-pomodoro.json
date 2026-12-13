@@ -1,0 +1,22 @@
+{
+  "id": "my-pomodoro",
+  "name": "My Pomodoro",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Minimal Polymer web app for following the Pomodoro time-management technique.",
+  "tags": [
+    "Web App",
+    "Polymer"
+  ],
+  "links": [
+    {
+      "label": "Demo",
+      "href": "https://my-pomodoro-62da9.firebaseapp.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/my-pomodoro"
+    }
+  ],
+  "order": 17
+}

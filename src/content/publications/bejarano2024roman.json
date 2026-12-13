@@ -1,0 +1,25 @@
+{
+  "id": "bejarano2024roman",
+  "title": "Hardships in the Land of Oz: Robot Control Challenges Faced by HRI Researchers and Real-World Teleoperators",
+  "type": "full-paper",
+  "authors": [
+    "Alexandra Bejarano",
+    "Saad Elbeleidy",
+    "Terran Mott",
+    "Sebastian Negrete-Alamillo",
+    "Luis Angel Armenta",
+    "Tom Williams"
+  ],
+  "venue": "2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), pp. 1294–1300",
+  "venueShort": "RO-MAN",
+  "year": 2024,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://peerbots.org/research/publications"
+  },
+  "bibtex": "@inproceedings{bejarano2024hardships,\n  author    = {Bejarano, Alexandra and Elbeleidy, Saad and Mott, Terran and Negrete-Alamillo, Sebastian and Armenta, Luis Angel and Williams, Tom},\n  title     = {Hardships in the Land of Oz: Robot Control Challenges Faced by HRI Researchers and Real-World Teleoperators},\n  booktitle = {2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2024},\n  pages     = {1294--1300}\n}",
+  "order": 7
+}

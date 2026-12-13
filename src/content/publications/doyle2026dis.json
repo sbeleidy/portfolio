@@ -1,0 +1,25 @@
+{
+  "id": "doyle2026dis",
+  "title": "Analyzing Adoption Factors for Humanoid Robot Communication Features in Industry Contexts",
+  "type": "full-paper",
+  "authors": [
+    "Dylan Thomas Doyle",
+    "Ross Mead",
+    "Saad Elbeleidy"
+  ],
+  "venue": "Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ’26), pp. 317–331",
+  "venueShort": "DIS",
+  "year": 2026,
+  "category": "hri",
+  "topics": [
+    "Humanoid Adoption",
+    "Expressive Faces"
+  ],
+  "links": {
+    "paperSite": "https://peerbots.github.io/paper-humanoid-communication-adoption-factors/",
+    "studyPage": "https://vizij.ai/research/peerbots-fellowship-1/",
+    "doi": "https://doi.org/10.1145/3800645.3812900"
+  },
+  "bibtex": "@inproceedings{doyle2026analyzing,\n  author    = {Doyle, Dylan Thomas and Mead, Ross and Elbeleidy, Saad},\n  title     = {Analyzing Adoption Factors for Humanoid Robot Communication Features in Industry Contexts},\n  booktitle = {Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS '26)},\n  year      = {2026},\n  pages     = {317--331},\n  doi       = {10.1145/3800645.3812900}\n}",
+  "order": 1
+}

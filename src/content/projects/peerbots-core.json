@@ -1,0 +1,27 @@
+{
+  "id": "peerbots-core",
+  "name": "Peerbots Core (@peerbots/core)",
+  "role": "Lead Developer & Architect",
+  "section": "work",
+  "description": "Shared React UI design system, interactive charts, and companion academic paper website components reused across Peerbots web apps and published HRI paper sites.",
+  "tags": [
+    "Peerbots",
+    "Open Source",
+    "Design System"
+  ],
+  "links": [
+    {
+      "label": "Docs",
+      "href": "https://peerbots.github.io/peerbots-core/"
+    },
+    {
+      "label": "DIS ’26 Paper Site",
+      "href": "https://peerbots.github.io/paper-humanoid-communication-adoption-factors/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/PEERbots/peerbots-core"
+    }
+  ],
+  "order": 4
+}

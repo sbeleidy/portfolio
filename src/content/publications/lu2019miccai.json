@@ -1,0 +1,25 @@
+{
+  "id": "lu2019miccai",
+  "title": "Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions",
+  "type": "full-paper",
+  "authors": [
+    "Lyujian Lu",
+    "Saad Elbeleidy",
+    "Lauren Baker",
+    "Hua Wang",
+    "Heng Huang",
+    "Li Shen"
+  ],
+  "venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI ’19)",
+  "venueShort": "MICCAI",
+  "year": 2019,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "studyPage": "http://minds.mines.edu/people/saad"
+  },
+  "bibtex": "@inproceedings{lu2019improved,\n  author    = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren and Wang, Hua and Huang, Heng and Shen, Li},\n  title     = {Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention (MICCAI)},\n  year      = {2019}\n}",
+  "order": 26
+}

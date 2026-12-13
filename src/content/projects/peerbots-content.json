@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-content",
+  "name": "Peerbots Content Marketplace",
+  "role": "Lead Developer & Product Lead",
+  "section": "work",
+  "description": "Community authoring and sharing platform enabling therapists, teachers, and facilitators to create, organize, and publish reusable social robot dialogue and activity collections.",
+  "tags": [
+    "Peerbots",
+    "Open Source",
+    "Authoring"
+  ],
+  "links": [
+    {
+      "label": "Marketplace",
+      "href": "https://market.peerbots.org"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/PEERbots/peerbots-content"
+    }
+  ],
+  "order": 2
+}

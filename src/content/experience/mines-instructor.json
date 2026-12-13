@@ -1,0 +1,17 @@
+{
+  "id": "mines-instructor",
+  "role": "Course Instructor",
+  "organization": "Colorado School of Mines",
+  "period": "Aug 2017 – May 2021",
+  "location": "Golden, CO",
+  "lenses": [
+    "Teaching"
+  ],
+  "summary": "Redesigned and taught Introduction to Machine Learning (undergraduate and graduate) and taught Introduction to Computer Science.",
+  "highlights": [
+    "Redesigned Introduction to Machine Learning handouts, lectures (following Edward Tufte presentation guidelines), exercises, case studies, and exams.",
+    "Instructed ~40 to ~160 students per term across four semesters (Fall 2018: 4.09/5 rating; Fall 2019: 4.20/5 rating), plus an Intro to CS section of ~60 students (Fall 2017)."
+  ],
+  "hidden": false,
+  "order": 8
+}

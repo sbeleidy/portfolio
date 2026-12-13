@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-courses",
+  "name": "Peerbots Courses & Curriculum",
+  "role": "Program Lead & Co-Author",
+  "section": "work",
+  "description": "Open-access structured learning pathways built with P2PU’s course-in-a-box to help facilitators master digital puppeteering, clinical protocols, and robot co-design.",
+  "tags": [
+    "Peerbots",
+    "Education",
+    "Open Access"
+  ],
+  "links": [
+    {
+      "label": "Courses",
+      "href": "http://course.peerbots.org/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/PEERbots/course-in-a-box"
+    }
+  ],
+  "order": 6
+}

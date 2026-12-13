@@ -1,0 +1,27 @@
+{
+  "id": "vizij",
+  "name": "Vizij",
+  "role": "Contributor",
+  "section": "work",
+  "description": "Modular open-source ecosystem for designing, rigging, animating, and deploying expressive rendered robot faces across robot platforms; developed across Peerbots, Semio Community, and Quori.",
+  "tags": [
+    "Open Source",
+    "Robot Faces",
+    "Ecosystem"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "href": "https://vizij.ai"
+    },
+    {
+      "label": "HRI ’26 Tutorial",
+      "href": "https://vizij.ai/events/hri-2026-tutorial/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/vizij-ai"
+    }
+  ],
+  "order": 9
+}

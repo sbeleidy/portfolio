@@ -1,0 +1,27 @@
+{
+  "id": "elbeleidy2026vizij-hri",
+  "title": "Vizij: A Workshop & Tutorial on Expressive Robot Faces",
+  "type": "workshop",
+  "authors": [
+    "Saad Elbeleidy",
+    "Andrew Schoen",
+    "Christopher Birmingham",
+    "Tiago Ribeiro",
+    "Victor Paléologue",
+    "Douglas Dooley",
+    "Ross Mead"
+  ],
+  "venue": "Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (HRI ’26)",
+  "venueShort": "HRI Companion",
+  "year": 2026,
+  "category": "hri",
+  "topics": [
+    "Expressive Faces"
+  ],
+  "links": {
+    "paperSite": "https://vizij.ai/events/hri-2026-tutorial/",
+    "doi": "https://doi.org/10.1145/3776734.3789491"
+  },
+  "bibtex": "@inproceedings{elbeleidy2026vizij,\n  author    = {Elbeleidy, Saad and Schoen, Andrew and Birmingham, Christopher and Ribeiro, Tiago and Pal{\\'e}ologue, Victor and Dooley, Douglas and Mead, Ross},\n  title     = {Vizij: A Workshop \\& Tutorial on Expressive Robot Faces},\n  booktitle = {Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (HRI '26)},\n  year      = {2026},\n  doi       = {10.1145/3776734.3789491}\n}",
+  "order": 3
+}

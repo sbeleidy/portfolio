@@ -1,0 +1,23 @@
+{
+  "id": "elbeleidy2024hriws",
+  "title": "A Preliminary Multi-Level Service Blueprint of Robot End-User Development in Socially Assistive Robots",
+  "type": "workshop-paper",
+  "authors": [
+    "Saad Elbeleidy",
+    "Alexandra Bejarano",
+    "Tom Williams"
+  ],
+  "venue": "HRI ’24 Workshop on End-User Development for Human-Robot Interaction (EUD4HRI)",
+  "venueShort": "HRI Workshop",
+  "year": 2024,
+  "category": "hri",
+  "topics": [
+    "End-User Authoring",
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hriws/"
+  },
+  "bibtex": "@inproceedings{elbeleidy2024service,\n  author    = {Elbeleidy, Saad and Bejarano, Alexandra and Williams, Tom},\n  title     = {A Preliminary Multi-Level Service Blueprint of Robot End-User Development in Socially Assistive Robots},\n  booktitle = {HRI Workshop on End-User Development for Human-Robot Interaction (EUD4HRI)},\n  year      = {2024}\n}",
+  "order": 10
+}

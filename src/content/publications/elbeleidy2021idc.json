@@ -1,0 +1,27 @@
+{
+  "id": "elbeleidy2021idc",
+  "title": "Analyzing Teleoperation Interface Usage of Robots in Therapy for Children with Autism",
+  "type": "full-paper",
+  "authors": [
+    "Saad Elbeleidy",
+    "Daniel Rosen",
+    "Dan Liu",
+    "Aubrey Shick",
+    "Tom Williams"
+  ],
+  "venue": "Proceedings of the 20th Annual ACM Interaction Design and Children Conference (IDC ’21), pp. 112–118",
+  "venueShort": "IDC",
+  "year": 2021,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1145/3459990.3460715",
+    "pdf": "https://drive.google.com/file/d/1I_vL7nLraB_5K0pPiY331L2lFu0yAysN/view?usp=sharing",
+    "video": "https://youtu.be/TjLnrE2hnS4",
+    "blog": "https://medium.com/mines-robotics/how-therapists-control-robots-when-used-in-therapy-with-children-with-autism-56967a943812"
+  },
+  "bibtex": "@inproceedings{elbeleidy2021analyzing,\n  author    = {Elbeleidy, Saad and Rosen, Daniel and Liu, Dan and Shick, Aubrey and Williams, Tom},\n  title     = {Analyzing Teleoperation Interface Usage of Robots in Therapy for Children with Autism},\n  booktitle = {Proceedings of the 20th Annual ACM Interaction Design and Children Conference (IDC '21)},\n  year      = {2021},\n  pages     = {112--118},\n  doi       = {10.1145/3459990.3460715}\n}",
+  "order": 18
+}

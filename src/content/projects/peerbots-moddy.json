@@ -1,0 +1,19 @@
+{
+  "id": "peerbots-moddy",
+  "name": "Moddy",
+  "role": "Project Lead & Developer",
+  "section": "work",
+  "description": "Software-generated, 3D-printable modular robot body from Peerbots designed to make physical social robot enclosures affordable and customizable.",
+  "tags": [
+    "Peerbots",
+    "Hardware",
+    "3D Printable"
+  ],
+  "links": [
+    {
+      "label": "Overview",
+      "href": "https://peerbots.org/platform/moddy"
+    }
+  ],
+  "order": 5
+}

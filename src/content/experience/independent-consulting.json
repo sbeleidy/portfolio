@@ -1,0 +1,18 @@
+{
+  "id": "independent-consulting",
+  "role": "Independent Consultant & Technical Advisor",
+  "organization": "For-Profit & Non-Profit Organizations",
+  "period": "Ongoing",
+  "lenses": [
+    "Consulting",
+    "Leadership",
+    "Engineering"
+  ],
+  "summary": "Advising startups, mission-driven nonprofits, and research groups at the intersection of human-centered robotics, applied ML/AI, and open-source software.",
+  "highlights": [
+    "For-profit engagements: HRI and end-user interface strategy, technical product scoping, UX research synthesis, and pragmatic software/ML architecture.",
+    "Non-profit & research engagements: open-source ecosystem design, research-to-product translation, technical feasibility reviews, and grant-backed tooling strategy."
+  ],
+  "hidden": false,
+  "order": 4
+}

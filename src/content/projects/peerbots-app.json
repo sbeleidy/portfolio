@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-app",
+  "name": "Peerbots Web App (Controller & Face)",
+  "role": "Executive Director",
+  "section": "work",
+  "description": "Free, cross-platform progressive web app turning everyday screens into expressive social robot faces with a real-time controller for educators, therapists, artists, and HRI researchers.",
+  "tags": [
+    "Peerbots",
+    "Open Source",
+    "Web App"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "href": "https://peerbots.org"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/PEERbots/PEERbots"
+    }
+  ],
+  "order": 1
+}

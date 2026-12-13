@@ -1,0 +1,23 @@
+{
+  "id": "semio-quori",
+  "name": "Semio Community & Quori",
+  "role": "Deputy Executive Director",
+  "section": "work",
+  "description": "Community-driven open-source social robotics initiatives, shared software platforms, and collaborative research fellowships.",
+  "tags": [
+    "Community",
+    "Open Source",
+    "Robotics"
+  ],
+  "links": [
+    {
+      "label": "Semio Community",
+      "href": "https://semio.community"
+    },
+    {
+      "label": "Quori",
+      "href": "https://quori.org"
+    }
+  ],
+  "order": 11
+}

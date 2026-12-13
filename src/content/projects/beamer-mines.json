@@ -1,0 +1,18 @@
+{
+  "id": "beamer-mines",
+  "name": "Beamer Mines",
+  "role": "Creator",
+  "section": "fun",
+  "description": "LaTeX Beamer color theme styled for the Colorado School of Mines.",
+  "tags": [
+    "LaTeX",
+    "Theme"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/beamer-mines"
+    }
+  ],
+  "order": 20
+}

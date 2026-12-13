@@ -1,0 +1,430 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+site_url: https://saad.phd
+
+backend:
+  name: github
+  repo: sbeleidy/portfolio
+  branch: main
+
+publish_mode:
+  type: preview
+  direct_publish: true
+
+media_folder: public/img
+public_folder: /img
+
+singletons:
+  - name: profile
+    label: Profile & Home
+    icon: person
+    file: src/content/profile.json
+    fields:
+      - { name: name, label: Full Name, widget: string }
+      - { name: greeting, label: Homepage Greeting, widget: string }
+      - { name: portrait, label: Portrait Photo, widget: image }
+      - { name: location, label: Location, widget: string }
+      - { name: siteUrl, label: Site URL, widget: string }
+      - { name: bookingUrl, label: Booking Form URL, widget: string }
+      - { name: bookingCta, label: Booking Link Text, widget: string, default: Book time with me }
+      - name: bioParagraphs
+        label: Homepage Bio Paragraphs
+        widget: list
+        hint: 'Supports inline [link text](url) and *italics*. Internal links start with / (e.g. [interactive CV](/cv)).'
+        field:
+          name: paragraph
+          label: Paragraph
+          widget: text
+      - name: consulting
+        label: Consulting Copy
+        widget: object
+        fields:
+          - { name: short, label: Homepage & CV Overview, widget: text }
+          - { name: forProfit, label: For-Profit Bullet (CV), widget: text }
+          - { name: nonProfit, label: Non-Profit & Research Bullet (CV), widget: text }
+      - name: socials
+        label: Social & Academic Profiles
+        widget: list
+        summary: '{{fields.label}}'
+        fields:
+          - { name: label, label: Platform Label, widget: string }
+          - { name: href, label: Profile URL, widget: string }
+      - name: languages
+        label: Languages (CV)
+        widget: list
+        summary: '{{fields.name}} ({{fields.level}})'
+        fields:
+          - { name: name, label: Language, widget: string }
+          - { name: level, label: Proficiency, widget: string }
+
+  - name: research
+    label: Research Philosophy
+    icon: psychology
+    file: src/content/research.json
+    fields:
+      - { name: title, label: Page Title, widget: string }
+      - { name: subtitle, label: Page Subtitle, widget: string }
+      - name: intro
+        label: Intro Paragraphs
+        widget: list
+        field:
+          name: paragraph
+          label: Paragraph
+          widget: text
+      - name: principles
+        label: Core Principles
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+          - { name: id, label: ID, widget: uuid, read_only: false }
+          - { name: title, label: Heading, widget: string }
+          - { name: lead, label: Lead Line, widget: string }
+          - name: body
+            label: Paragraphs
+            widget: list
+            field:
+              name: paragraph
+              label: Paragraph
+              widget: text
+      - name: dissertation
+        label: Dissertation Callout
+        widget: object
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: venue, label: Venue & Year, widget: string }
+          - { name: summary, label: Summary, widget: text }
+          - { name: href, label: Dissertation URL, widget: string }
+      - name: currentDirections
+        label: Current Focus Areas
+        widget: list
+        summary: '{{fields.label}}'
+        fields:
+          - { name: label, label: Area Name, widget: string }
+          - { name: description, label: Description, widget: text }
+
+collections:
+  - name: experience
+    label: Experience (CV)
+    label_singular: Role
+    icon: work
+    description: 'Roles shown on /cv. Drag and drop entries to reorder; toggle "Hidden" to archive roles like internships without deleting them.'
+    folder: src/content/experience
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: role
+    slug: '{{role}}-{{organization}}'
+    summary: '{{role}} · {{organization}} ({{period}})'
+    table_columns:
+      - role
+      - organization
+      - period
+      - hidden
+    bulk_edit:
+      fields: [role, organization, period, location, hidden]
+    view_filters:
+      - label: Visible on CV
+        field: hidden
+        ne: true
+      - label: Hidden (Archived / Internships)
+        field: hidden
+        eq: true
+    fields:
+      - { name: id, label: ID, widget: uuid, read_only: false }
+      - { name: role, label: Role Title, widget: string }
+      - { name: organization, label: Organization, widget: string }
+      - { name: organizationUrl, label: Organization URL, widget: string, required: false }
+      - { name: period, label: Period, widget: string, hint: 'e.g. Mar 2024 – Present' }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: hidden, label: Hide from Public CV, widget: boolean, default: false, required: false }
+      - name: lenses
+        label: CV Lenses
+        widget: select
+        multiple: true
+        options:
+          - Leadership
+          - Research
+          - Engineering
+          - Teaching
+          - Consulting
+      - { name: summary, label: Summary, widget: text }
+      - name: highlights
+        label: Highlights / Bullets
+        widget: list
+        required: false
+        field:
+          name: item
+          label: Highlight
+          widget: text
+      - name: links
+        label: Related Links
+        widget: list
+        required: false
+        summary: '{{fields.label}}'
+        fields:
+          - { name: label, label: Label, widget: string }
+          - { name: href, label: URL, widget: string }
+
+  - name: education
+    label: Education (CV)
+    label_singular: Degree
+    icon: school
+    folder: src/content/education
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: degree
+    slug: '{{degree}}-{{institution}}'
+    summary: '{{degree}} · {{institution}} ({{period}})'
+    table_columns:
+      - degree
+      - institution
+      - period
+    fields:
+      - { name: degree, label: Degree, widget: string }
+      - { name: institution, label: Institution, widget: string }
+      - { name: period, label: Period, widget: string }
+      - { name: note, label: Note / Dissertation, widget: text, required: false }
+      - name: link
+        label: Optional Link
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: label, label: Label, widget: string, required: false }
+          - { name: href, label: URL, widget: string, required: false }
+
+  - name: publication_types
+    label: Publication Types
+    label_singular: Publication Type
+    icon: category
+    description: 'Publication sections shown on /publications (e.g. Full Papers, LBRs, Workshops, Workshop Papers, White Papers). Add new types here and drag to change section order.'
+    folder: src/content/publication-types
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: label
+    slug: '{{id}}'
+    summary: '{{label}} ({{id}})'
+    table_columns:
+      - label
+      - shortLabel
+      - id
+    fields:
+      - { name: id, label: Slug / ID, widget: string, hint: 'Unique lowercase slug, e.g. full-paper, lbr, white-paper, book-chapter' }
+      - { name: label, label: Section Heading, widget: string, hint: 'Heading shown on /publications, e.g. Late-Breaking Reports (LBRs)' }
+      - { name: shortLabel, label: Short Filter Label, widget: string, required: false, hint: 'Optional shorter label for dropdown filter, e.g. LBRs' }
+
+  - name: publications
+    label: Publications
+    label_singular: Publication
+    icon: article
+    description: 'Published papers, LBRs, workshops, workshop papers, white papers, and dissertation shown on /publications.'
+    folder: src/content/publications
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: title
+    slug: '{{year}}-{{title}}'
+    summary: '{{venueShort}} · {{year}} — {{title}}'
+    table_columns:
+      - year
+      - venueShort
+      - title
+      - type
+      - category
+    sortable_fields:
+      - { field: year, label: Year, default_sort: desc }
+      - title
+      - venueShort
+      - type
+      - category
+    view_groups:
+      - label: Publication Type
+        field: type
+    view_filters:
+      - label: HRI & Social Robotics
+        field: category
+        eq: hri
+      - label: Earlier ML & Biomedical
+        field: category
+        eq: ml
+      - label: Has Paper Site
+        field: links.paperSite
+        empty: false
+    bulk_edit:
+      fields: [title, type, venueShort, year, category]
+    fields:
+      - { name: id, label: Citation Key / ID, widget: uuid, read_only: false }
+      - { name: title, label: Title, widget: string }
+      - name: type
+        label: Publication Type
+        widget: relation
+        collection: publication_types
+        value_field: id
+        display_fields: [label]
+        search_fields: [label, shortLabel, id]
+        default: full-paper
+      - name: authors
+        label: Authors
+        widget: list
+        hint: 'Add authors in citation order. "Saad Elbeleidy" is automatically emphasized.'
+      - { name: venue, label: Full Venue, widget: string }
+      - { name: venueShort, label: Short Venue (without year), widget: string, hint: 'Venue abbreviation without year, e.g. DIS, CSCW, RO-MAN, HRI LBR. Displayed automatically as venueShort''YY (e.g. DIS''26).' }
+      - { name: year, label: Year, widget: number, value_type: int, min: 2000, max: 2100 }
+      - name: category
+        label: Category
+        widget: select
+        default: hri
+        options:
+          - { label: 'HRI & Social Robotics (Default View)', value: hri }
+          - { label: 'Earlier ML & Biomedical (Optional Toggle)', value: ml }
+      - name: topics
+        label: Topics
+        widget: select
+        multiple: true
+        options:
+          - Teleoperation & Care Wizards
+          - Expressive Faces
+          - Humanoid Adoption
+          - End-User Authoring
+          - Dialogue & Norms
+          - Machine Learning
+      - name: links
+        label: Links
+        widget: object
+        collapsed: false
+        fields:
+          - { name: paperSite, label: Companion Paper Site URL, widget: string, required: false }
+          - { name: studyPage, label: Study / Project Page URL, widget: string, required: false }
+          - { name: pdf, label: PDF URL, widget: string, required: false }
+          - { name: doi, label: DOI URL, widget: string, required: false }
+          - { name: video, label: Video URL, widget: string, required: false }
+          - { name: blog, label: Blog Post URL, widget: string, required: false }
+          - { name: code, label: Code / Repo URL, widget: string, required: false }
+      - name: bibtex
+        label: BibTeX
+        widget: code
+        output_code_only: true
+        allow_language_selection: false
+        default_language: tex
+        required: false
+
+  - name: talks
+    label: Talks
+    label_singular: Talk
+    icon: mic
+    description: 'Invited, contributed (CFP/selected), keynote, panel, and guest lecture talks shown on /talks. Drag and drop entries to reorder.'
+    folder: src/content/talks
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: title
+    slug: '{{date}}-{{title}}'
+    summary: '{{date}} · {{kind}} — {{title}}'
+    table_columns:
+      - date
+      - kind
+      - title
+      - event
+      - hidden
+    view_groups:
+      - label: Kind
+        field: kind
+    view_filters:
+      - label: Visible
+        field: hidden
+        ne: true
+      - label: Hidden
+        field: hidden
+        eq: true
+      - label: Invited
+        field: kind
+        eq: Invited
+      - label: Contributed
+        field: kind
+        eq: Contributed
+    bulk_edit:
+      fields: [title, kind, event, date, hidden]
+    fields:
+      - { name: id, label: ID, widget: uuid, read_only: false }
+      - { name: title, label: Talk Title, widget: string }
+      - name: kind
+        label: Talk Type
+        widget: select
+        default: Invited
+        options:
+          - Invited
+          - Contributed
+          - Keynote
+          - Panel
+          - Guest Lecture
+          - Tutorial
+          - Other
+      - { name: event, label: Event / Host / Venue, widget: string }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: date, label: Date, widget: string, hint: 'e.g. Apr 2026 or 2026' }
+      - { name: summary, label: Short Summary, widget: text, required: false }
+      - { name: hidden, label: Hide from Public Talks Page, widget: boolean, default: false, required: false }
+      - name: links
+        label: Links
+        widget: object
+        collapsed: false
+        required: false
+        fields:
+          - { name: slides, label: Slides URL, widget: string, required: false }
+          - { name: video, label: Video URL, widget: string, required: false }
+          - { name: event, label: Event Page URL, widget: string, required: false }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    icon: code
+    description: 'Projects shown on /projects, grouped into Work & Open Source and Just for Fun. Drag and drop entries to reorder.'
+    folder: src/content/projects
+    extension: json
+    format: json
+    reorder: true
+    identifier_field: name
+    slug: '{{name}}'
+    summary: '{{name}} — {{role}}'
+    table_columns:
+      - name
+      - role
+      - section
+    view_groups:
+      - label: Section
+        field: section
+    view_filters:
+      - label: Work & Open Source
+        field: section
+        eq: work
+      - label: Just for Fun
+        field: section
+        eq: fun
+    bulk_edit:
+      fields: [name, role, section]
+    fields:
+      - { name: id, label: ID, widget: uuid, read_only: false }
+      - { name: name, label: Project Name, widget: string }
+      - { name: role, label: Your Role, widget: string, hint: 'e.g. Lead Developer, Contributor, Creator' }
+      - name: section
+        label: Section
+        widget: select
+        default: work
+        options:
+          - { label: 'Work & Open Source', value: work }
+          - { label: 'Just for Fun', value: fun }
+      - { name: description, label: Description, widget: text }
+      - name: tags
+        label: Tags
+        widget: list
+        required: false
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        summary: '{{fields.label}}'
+        fields:
+          - { name: label, label: Label, widget: string }
+          - { name: href, label: URL, widget: string }

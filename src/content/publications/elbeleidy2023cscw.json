@@ -1,0 +1,25 @@
+{
+  "id": "elbeleidy2023cscw",
+  "title": "Beyond the Session: Centering Teleoperators in Socially Assistive Robot-Child Interactions Reveals the Bigger Picture",
+  "type": "full-paper",
+  "authors": [
+    "Saad Elbeleidy",
+    "Terran Mott",
+    "Dan Liu",
+    "Ellen Yi-Luen Do",
+    "Elizabeth Reddy",
+    "Tom Williams"
+  ],
+  "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW2), Vol. 7, Article 326, pp. 1–27",
+  "venueShort": "CSCW",
+  "year": 2023,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1145/3610175"
+  },
+  "bibtex": "@article{elbeleidy2023beyond,\n  author  = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Do, Ellen Yi-Luen and Reddy, Elizabeth and Williams, Tom},\n  title   = {Beyond the Session: Centering Teleoperators in Socially Assistive Robot-Child Interactions Reveals the Bigger Picture},\n  journal = {Proceedings of the ACM on Human-Computer Interaction},\n  volume  = {7},\n  number  = {CSCW2},\n  articleno = {326},\n  pages   = {1--27},\n  year    = {2023},\n  doi     = {10.1145/3610175}\n}",
+  "order": 11
+}

@@ -1,0 +1,24 @@
+{
+  "id": "han2018ral",
+  "title": "Learning of Holism-Landmark Graph Embedding for Place Recognition in Long-Term Autonomy",
+  "type": "full-paper",
+  "authors": [
+    "Fei Han",
+    "Saad Elbeleidy",
+    "Hua Wang",
+    "Cang Ye",
+    "Hao Zhang"
+  ],
+  "venue": "IEEE Robotics and Automation Letters (RA-L), Vol. 3, No. 4, pp. 3669–3676",
+  "venueShort": "IEEE RA-L",
+  "year": 2018,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1109/LRA.2018.2856274"
+  },
+  "bibtex": "@article{han2018learning,\n  author  = {Han, Fei and Elbeleidy, Saad and Wang, Hua and Ye, Cang and Zhang, Hao},\n  title   = {Learning of Holism-Landmark Graph Embedding for Place Recognition in Long-Term Autonomy},\n  journal = {IEEE Robotics and Automation Letters},\n  volume  = {3},\n  number  = {4},\n  pages   = {3669--3676},\n  year    = {2018},\n  doi     = {10.1109/LRA.2018.2856274}\n}",
+  "order": 28
+}

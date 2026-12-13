@@ -1,0 +1,18 @@
+{
+  "id": "pivvit",
+  "role": "Product Manager Intern",
+  "organization": "Pivvit",
+  "period": "Jun 2012 – Sep 2012",
+  "location": "Washington DC–Baltimore Area",
+  "lenses": [
+    "Leadership",
+    "Engineering"
+  ],
+  "hidden": true,
+  "summary": "Supported full-lifecycle product definition, UX wireframing, API/database design, and QA for an e-commerce and philanthropy platform.",
+  "highlights": [
+    "Helped scope the MVP by trimming the initial feature set by over 50% and introduced Lean Startup practices alongside Agile delivery.",
+    "Partnered with the CTO and Technical Architect on database schemas and API endpoints, and led QA test verification."
+  ],
+  "order": 14
+}

@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-fellowship",
+  "name": "Peerbots Research Fellowship",
+  "role": "Program Director & Mentor",
+  "section": "work",
+  "description": "Annual paid fellowship funding and mentoring early-career HRI scholars translating human-centered robotics research into open-source tools.",
+  "tags": [
+    "Peerbots",
+    "Research",
+    "Fellowship"
+  ],
+  "links": [
+    {
+      "label": "Fellowship",
+      "href": "https://peerbots.org/research/fellowship"
+    },
+    {
+      "label": "Research",
+      "href": "https://peerbots.org/research"
+    }
+  ],
+  "order": 8
+}

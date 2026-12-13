@@ -1,0 +1,23 @@
+{
+  "id": "jazz-jam",
+  "name": "Jazz Jam",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Interactive jazz improvisation playground built on ReTiCo Incremental Units exploring low-latency multi-agent collaboration and multi-skill RL.",
+  "tags": [
+    "Interactive Demo",
+    "ReTiCo",
+    "Music"
+  ],
+  "links": [
+    {
+      "label": "Live Demo",
+      "href": "https://sbeleidy.github.io/jazz-jam/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/jazz-jam"
+    }
+  ],
+  "order": 12
+}

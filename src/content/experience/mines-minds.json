@@ -1,0 +1,19 @@
+{
+  "id": "mines-minds",
+  "role": "MS/PhD Research Assistant (Subteam Lead)",
+  "organization": "MInDS@Mines, Colorado School of Mines",
+  "period": "Aug 2017 – Sep 2020",
+  "location": "Golden, CO",
+  "lenses": [
+    "Research",
+    "Engineering"
+  ],
+  "summary": "Led a subteam of undergraduate researchers applying multi-modal, multiple-instance, and feature learning to medical imaging, NLP, and robotics.",
+  "highlights": [
+    "Applied test-driven research standards to verify algorithm convergence and experimental reproducibility; co-authored publications in IEEE TMI, IEEE TBME, AAAI, and RECOMB.",
+    "Collaborated with industry and research partners including Danone, ADAPT, and CASERM on gut microbiome, additive manufacturing, and geospatial ML.",
+    "Built team onboarding (including git training), GitLab workflows, and the MInDS@Mines research group website."
+  ],
+  "hidden": false,
+  "order": 9
+}

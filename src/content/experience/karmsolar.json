@@ -1,0 +1,16 @@
+{
+  "id": "karmsolar",
+  "role": "Software Developer Intern",
+  "organization": "KarmSolar",
+  "period": "Jun 2011 – Sep 2011",
+  "lenses": [
+    "Engineering"
+  ],
+  "hidden": true,
+  "summary": "Automated solar power plant technical and financial simulations in Python and ported tooling to a web interface.",
+  "highlights": [
+    "Modeled 25-year daily technical and financial performance for a desert agriculture solar project in Python, paired with Excel and PHP web interfaces.",
+    "Documented physical, functional, and operational architectures to streamline reproducibility and onboarding."
+  ],
+  "order": 15
+}

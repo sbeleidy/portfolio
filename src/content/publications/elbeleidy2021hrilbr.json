@@ -1,0 +1,22 @@
+{
+  "id": "elbeleidy2021hrilbr",
+  "title": "Teleoperation Interface Usage in Robot-Assisted Childhood ASD Therapy",
+  "type": "lbr",
+  "authors": [
+    "Saad Elbeleidy",
+    "Aubrey Shick",
+    "Tom Williams"
+  ],
+  "venue": "Companion Proceedings of the 2021 ACM/IEEE International Conference on Human-Robot Interaction (HRI ’21 LBR)",
+  "venueShort": "HRI LBR",
+  "year": 2021,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://mirrorlab.mines.edu/publications/"
+  },
+  "bibtex": "@inproceedings{elbeleidy2021teleoperation_lbr,\n  author    = {Elbeleidy, Saad and Shick, Aubrey and Williams, Tom},\n  title     = {Teleoperation Interface Usage in Robot-Assisted Childhood ASD Therapy},\n  booktitle = {Companion of the 2021 ACM/IEEE International Conference on Human-Robot Interaction (HRI '21)},\n  year      = {2021}\n}",
+  "order": 19
+}

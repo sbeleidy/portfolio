@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-face",
+  "name": "Peerbots Face Components",
+  "role": "Lead Developer & Maintainer",
+  "section": "work",
+  "description": "Reusable robot face components for embedding animated, expressive Peerbots faces into external web applications and robotics projects.",
+  "tags": [
+    "Peerbots",
+    "Open Source",
+    "Robot Faces"
+  ],
+  "links": [
+    {
+      "label": "Overview",
+      "href": "https://peerbots.org/platform"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/PEERbots/peerbots-face"
+    }
+  ],
+  "order": 3
+}

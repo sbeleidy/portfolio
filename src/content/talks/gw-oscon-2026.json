@@ -1,0 +1,14 @@
+{
+  "id": "gw-oscon-2026",
+  "title": "Peerbots & Vizij: Embracing Modular Open Source Technologies in an Open Source System",
+  "kind": "Contributed",
+  "event": "George Washington University Open Source Conference (GW OSCON)",
+  "location": "Washington, DC",
+  "date": "2026",
+  "summary": "Shared how Peerbots and Vizij use modular open-source building blocks to lower barriers in social robotics.",
+  "hidden": false,
+  "links": {
+    "event": "https://ospo.gwu.edu/open-source-conference-2026"
+  },
+  "order": 2
+}

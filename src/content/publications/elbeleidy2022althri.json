@@ -1,0 +1,25 @@
+{
+  "id": "elbeleidy2022althri",
+  "title": "Practical, Ethical, and Overlooked: Teleoperated Socially Assistive Robots in the Quest for Autonomy",
+  "type": "full-paper",
+  "authors": [
+    "Saad Elbeleidy",
+    "Terran Mott",
+    "Tom Williams"
+  ],
+  "venue": "Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (alt.HRI ’22), pp. 577–587",
+  "venueShort": "alt.HRI",
+  "year": 2022,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1109/HRI53351.2022.9889573",
+    "pdf": "https://drive.google.com/file/d/1qfhKB9b7DGyLDmJbzu2B03kbTfcbj1AO/view?usp=sharing",
+    "video": "https://www.youtube.com/watch?v=dXaLc_H52AY",
+    "blog": "https://medium.com/mines-robotics/the-future-of-socially-assistive-robots-need-not-be-autonomous-b1dbaa095371"
+  },
+  "bibtex": "@inproceedings{elbeleidy2022practical,\n  author    = {Elbeleidy, Saad and Mott, Terran and Williams, Tom},\n  title     = {Practical, Ethical, and Overlooked: Teleoperated Socially Assistive Robots in the Quest for Autonomy},\n  booktitle = {Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (HRI '22)},\n  year      = {2022},\n  pages     = {577--587},\n  doi       = {10.1109/HRI53351.2022.9889573}\n}",
+  "order": 15
+}
