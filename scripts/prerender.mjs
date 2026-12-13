@@ -51,26 +51,18 @@ for (const route of routes) {
   console.log(`Pre-rendered ${route.url} -> dist/${route.outFile}`)
 }
 
-// On Netlify Deploy Previews or Branch Deploys (or when CMS_BRANCH is set),
-// point Sveltia CMS at the preview's Git branch instead of `main` so testing
-// /admin/ on a PR reads from and commits to that PR branch safely.
-const previewBranch =
-  process.env.CMS_BRANCH ||
-  (process.env.CONTEXT &&
-  process.env.CONTEXT !== 'production' &&
-  process.env.HEAD
-    ? process.env.HEAD
-    : '')
-
-if (previewBranch && previewBranch !== 'main') {
+// Optional override for testing Sveltia CMS against a non-main branch:
+// `CMS_BRANCH=my-branch npm run build`
+const cmsBranch = process.env.CMS_BRANCH
+if (cmsBranch && cmsBranch !== 'main') {
   const cmsConfigPath = path.join(distDir, 'admin', 'config.yml')
   if (fs.existsSync(cmsConfigPath)) {
     const rawConfig = fs.readFileSync(cmsConfigPath, 'utf-8')
     const updatedConfig = rawConfig.replace(
       /^(\s*branch:\s*).*$/m,
-      `$1${previewBranch}`
+      `$1${cmsBranch}`
     )
     fs.writeFileSync(cmsConfigPath, updatedConfig, 'utf-8')
-    console.log(`Configured Sveltia CMS branch -> ${previewBranch}`)
+    console.log(`Configured Sveltia CMS branch -> ${cmsBranch}`)
   }
 }

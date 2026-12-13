@@ -6,9 +6,6 @@ backend:
   name: github
   repo: sbeleidy/portfolio
   branch: main
-  # On Netlify Deploy Previews / Branch Deploys, scripts/prerender.mjs automatically
-  # rewrites `branch:` in dist/admin/config.yml to the preview's branch ($HEAD) so
-  # CMS edits on a PR commit to that PR branch instead of main.
 
 publish_mode:
   type: preview
