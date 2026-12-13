@@ -28,4 +28,19 @@ export interface ProfileData {
   languages: LanguageItem[]
 }
 
-export const profile: ProfileData = profileData
+function resolvePublicAsset(assetPath: string): string {
+  if (
+    !assetPath ||
+    /^https?:\/\//i.test(assetPath) ||
+    assetPath.startsWith('data:')
+  ) {
+    return assetPath
+  }
+  const base = import.meta.env.BASE_URL || '/'
+  return `${base}${assetPath.replace(/^\/+/, '')}`
+}
+
+export const profile: ProfileData = {
+  ...profileData,
+  portrait: resolvePublicAsset(profileData.portrait),
+}
