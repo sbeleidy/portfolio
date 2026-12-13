@@ -1,0 +1,17 @@
+{
+  "id": "sunboat",
+  "role": "Business Analyst",
+  "organization": "Sunboat Commerce",
+  "period": "Nov 2014 – Nov 2015",
+  "location": "Cairo, Egypt",
+  "lenses": [
+    "Leadership"
+  ],
+  "summary": "Managed product import selection, pricing models, sales forecasting, and retail partner reporting.",
+  "highlights": [
+    "Built a 24-product pricing and ROI model incorporating currency exchange rate risk mitigation.",
+    "Pitched products to retailers, expanding distribution across Greater Cairo and the North Coast."
+  ],
+  "hidden": false,
+  "order": 13
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mines-mirrorlab",
+  "role": "Research Assistant / PhD Candidate",
+  "organization": "MIRRORLab, Colorado School of Mines",
+  "organizationUrl": "https://mirrorlab.mines.edu",
+  "period": "Sep 2020 – May 2024",
+  "location": "Golden, CO",
+  "lenses": [
+    "Research"
+  ],
+  "summary": "Completed PhD research in collaboration with Peerbots on designing teleoperation and authoring tools for \"Care Wizards\" using socially assistive robots in therapy and education.",
+  "highlights": [
+    "Defined the dual-cycle model of robot-assisted therapy (inner live interaction cycle vs. outer preparation, authoring, and evaluation cycle) in CSCW 2023.",
+    "Published across CSCW, HRI, RO-MAN, IDC, and AAAI on teleoperator needs, invisible labor, autonomy trade-offs, and service blueprinting for end-user development."
+  ],
+  "links": [
+    {
+      "label": "Dissertation",
+      "href": "https://mirrorlab.mines.edu/publications/elbeleidy2024dissertation/"
+    }
+  ],
+  "hidden": false,
+  "order": 7
+}

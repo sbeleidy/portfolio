@@ -1,0 +1,19 @@
+{
+  "id": "data-visualization-slides",
+  "name": "Data Visualization Slides",
+  "role": "Author",
+  "section": "fun",
+  "description": "Interactive Jupyter notebook slide deck introducing and surveying data visualization concepts and techniques.",
+  "tags": [
+    "Jupyter",
+    "Slides",
+    "Data Viz"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/data-visualization-slides"
+    }
+  ],
+  "order": 16
+}

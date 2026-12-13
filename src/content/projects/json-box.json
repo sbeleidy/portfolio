@@ -1,0 +1,18 @@
+{
+  "id": "json-box",
+  "name": "<json-box>",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Web component that parses an input JSON string into a live editable JavaScript object exposed through a property.",
+  "tags": [
+    "Web Components",
+    "JSON"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/json-box"
+    }
+  ],
+  "order": 15
+}

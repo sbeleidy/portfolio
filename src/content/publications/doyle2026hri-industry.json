@@ -1,0 +1,22 @@
+{
+  "id": "doyle2026hri-industry",
+  "title": "Operational Constraints vs Social Benefits: Trade-offs Shaping Industry Adoption of Humanoid Communication Modalities",
+  "type": "full-paper",
+  "authors": [
+    "Dylan Thomas Doyle",
+    "Ross Mead",
+    "Saad Elbeleidy"
+  ],
+  "venue": "2026 ACM/IEEE International Conference on Human-Robot Interaction (HRI ’26 Industry Track)",
+  "venueShort": "HRI Industry",
+  "year": 2026,
+  "category": "hri",
+  "topics": [
+    "Humanoid Adoption"
+  ],
+  "links": {
+    "studyPage": "https://peerbots.org/research/publications"
+  },
+  "bibtex": "@inproceedings{doyle2026operational,\n  author    = {Doyle, Dylan Thomas and Mead, Ross and Elbeleidy, Saad},\n  title     = {Operational Constraints vs Social Benefits: Trade-offs Shaping Industry Adoption of Humanoid Communication Modalities},\n  booktitle = {2026 ACM/IEEE International Conference on Human-Robot Interaction (HRI '26 Industry Track)},\n  year      = {2026}\n}",
+  "order": 2
+}

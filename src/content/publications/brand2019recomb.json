@@ -1,0 +1,25 @@
+{
+  "id": "brand2019recomb",
+  "title": "Learning Robust Multi-Label Sample Specific Distances for Identifying HIV-1 Drug Resistance",
+  "type": "full-paper",
+  "authors": [
+    "Lodewijk Brand",
+    "Xue Yang",
+    "Kai Liu",
+    "Saad Elbeleidy",
+    "Hua Wang",
+    "Hao Zhang"
+  ],
+  "venue": "Research in Computational Molecular Biology (RECOMB ’19), LNCS Vol. 11467, pp. 51–67",
+  "venueShort": "RECOMB",
+  "year": 2019,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1007/978-3-030-17083-7_4"
+  },
+  "bibtex": "@inproceedings{brand2019learning,\n  author    = {Brand, Lodewijk and Yang, Xue and Liu, Kai and Elbeleidy, Saad and Wang, Hua and Zhang, Hao},\n  title     = {Learning Robust Multi-Label Sample Specific Distances for Identifying HIV-1 Drug Resistance},\n  booktitle = {Research in Computational Molecular Biology (RECOMB)},\n  series    = {LNCS},\n  volume    = {11467},\n  pages     = {51--67},\n  year      = {2019},\n  doi       = {10.1007/978-3-030-17083-7_4}\n}",
+  "order": 27
+}

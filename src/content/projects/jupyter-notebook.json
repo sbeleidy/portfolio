@@ -1,0 +1,22 @@
+{
+  "id": "jupyter-notebook",
+  "name": "<jupyter-notebook>",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Web component wrapper around notebookjs for embedding rendered Jupyter notebooks directly inside web pages.",
+  "tags": [
+    "Web Components",
+    "Jupyter"
+  ],
+  "links": [
+    {
+      "label": "Demo",
+      "href": "https://sbeleidy.github.io/jupyter-notebook"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/jupyter-notebook"
+    }
+  ],
+  "order": 14
+}

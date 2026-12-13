@@ -1,0 +1,28 @@
+{
+  "id": "elbeleidy2025vizij-urrad",
+  "title": "Vizij: Supporting the Design, Animation, and Deployment of Rendered Robot Faces",
+  "type": "workshop-paper",
+  "authors": [
+    "Saad Elbeleidy*",
+    "Andrew Schoen*",
+    "Christopher Birmingham",
+    "Tiago Ribeiro",
+    "Victor Paléologue",
+    "Douglas Dooley",
+    "Ross Mead"
+  ],
+  "venue": "Proceedings of the 3rd AAAI Fall Symposium on Unifying Representations for Robot Application Development (UR-RAD ’25)",
+  "venueShort": "AAAI UR-RAD",
+  "year": 2025,
+  "category": "hri",
+  "topics": [
+    "Expressive Faces",
+    "End-User Authoring"
+  ],
+  "links": {
+    "paperSite": "https://vizij.ai/",
+    "studyPage": "https://www.researchgate.net/publication/397497233_Vizij_Supporting_the_design_animation_and_deployment_of_rendered_robot_faces"
+  },
+  "bibtex": "@inproceedings{elbeleidy2025vizij,\n  author    = {Elbeleidy, Saad and Schoen, Andrew and Birmingham, Christopher and Ribeiro, Tiago and Pal{\\'e}ologue, Victor and Dooley, Douglas and Mead, Ross},\n  title     = {Vizij: Supporting the Design, Animation, and Deployment of Rendered Robot Faces},\n  booktitle = {Proceedings of the 3rd AAAI Fall Symposium on Unifying Representations for Robot Application Development (UR-RAD)},\n  year      = {2025}\n}",
+  "order": 4
+}

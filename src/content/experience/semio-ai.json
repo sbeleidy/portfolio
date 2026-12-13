@@ -1,0 +1,18 @@
+{
+  "id": "semio-ai",
+  "role": "Researcher",
+  "organization": "Semio AI",
+  "organizationUrl": "https://semio.ai",
+  "period": "Jun 2026 – Present",
+  "lenses": [
+    "Research",
+    "Engineering"
+  ],
+  "summary": "Conducting human-robot interaction research and building open, modular tools connecting expressive robot interfaces with real-world deployments.",
+  "highlights": [
+    "Collaborating on expressive robot face architecture (Vizij) and empirical studies of communication modality adoption in industry humanoid robotics.",
+    "Translating qualitative and technical HRI findings into reusable developer and practitioner tooling."
+  ],
+  "hidden": false,
+  "order": 2
+}

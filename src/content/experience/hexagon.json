@@ -1,0 +1,16 @@
+{
+  "id": "hexagon",
+  "role": "Software Developer Intern",
+  "organization": "Hexagon US Federal",
+  "period": "May 2020 – Aug 2020",
+  "lenses": [
+    "Engineering"
+  ],
+  "hidden": true,
+  "summary": "Built applied machine learning and computer vision prototypes across NLP, augmented reality, security, and geospatial mapping.",
+  "highlights": [
+    "Automated maintenance log classification with Amazon Comprehend and prototyped AR object labeling and text translation using Google Cloud AI.",
+    "Built a computer-vision security prototype on BLK 247 sensors and an initial drone-imagery map labeling tool."
+  ],
+  "order": 10
+}

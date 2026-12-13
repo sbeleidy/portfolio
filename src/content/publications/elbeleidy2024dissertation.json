@@ -1,0 +1,21 @@
+{
+  "id": "elbeleidy2024dissertation",
+  "title": "Designing Tools for Care Wizards: Centering the People Behind Socially Assistive Robots to Design Successful Robotics Systems",
+  "type": "dissertation",
+  "authors": [
+    "Saad Elbeleidy"
+  ],
+  "venue": "PhD Dissertation, Colorado School of Mines",
+  "venueShort": "PhD Dissertation",
+  "year": 2024,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards",
+    "End-User Authoring"
+  ],
+  "links": {
+    "paperSite": "https://mirrorlab.mines.edu/publications/elbeleidy2024dissertation/"
+  },
+  "bibtex": "@phdthesis{elbeleidy2024designing,\n  author = {Elbeleidy, Saad},\n  title  = {Designing Tools for Care Wizards: Centering the People Behind Socially Assistive Robots to Design Successful Robotics Systems},\n  school = {Colorado School of Mines},\n  year   = {2024}\n}",
+  "order": 5
+}

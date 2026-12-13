@@ -1,0 +1,22 @@
+{
+  "id": "romero2024roman",
+  "title": "Understanding Barriers to Entry and Invisible Labor for Educational Care Wizards",
+  "type": "full-paper",
+  "authors": [
+    "Shane Romero",
+    "Saad Elbeleidy",
+    "Tom Williams"
+  ],
+  "venue": "2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), pp. 1287–1293",
+  "venueShort": "RO-MAN",
+  "year": 2024,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://mirrorlab.mines.edu/publications/romero2024roman/"
+  },
+  "bibtex": "@inproceedings{romero2024understanding,\n  author    = {Romero, Shane and Elbeleidy, Saad and Williams, Tom},\n  title     = {Understanding Barriers to Entry and Invisible Labor for Educational Care Wizards},\n  booktitle = {2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2024},\n  pages     = {1287--1293}\n}",
+  "order": 8
+}

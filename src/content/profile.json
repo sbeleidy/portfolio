@@ -1,0 +1,54 @@
+{
+  "name": "Saad Elbeleidy",
+  "greeting": "Hi, I'm Saad Elbeleidy.",
+  "portrait": "/img/saad.jpg",
+  "location": "Arlington, Virginia",
+  "siteUrl": "https://saad.phd",
+  "bookingUrl": "https://calendar.app.google/jmqjBCtDkK3y2wLr7",
+  "bookingCta": "Book time with me",
+  "bioParagraphs": [
+    "I am a generalist software engineer and human-robot interaction researcher working to make social robotics practical and accessible for everyone. I serve as Executive Director & President at [Peerbots](https://peerbots.org), Deputy Executive Director at [Semio Community](https://semio.community), and Researcher at [Semio AI](https://semio.ai), and I am a member of the inaugural cohort of [GW OSPO Fellows](https://ospo.gwu.edu).",
+    "I completed my PhD at the [MIRRORLab](https://mirrorlab.mines.edu) at the Colorado School of Mines on designing tools for *Care Wizards*—the therapists, educators, and domain experts behind socially assistive robots. You can read about my [research philosophy and values](/research), browse my [publications and paper sites](/publications) and [talks](/talks), explore [projects](/projects) (both work and just for fun), or view my [interactive CV](/cv)."
+  ],
+  "consulting": {
+    "short": "I also consult and advise both for-profit and non-profit organizations on human-robot interaction, applied AI/ML, end-user software architecture, and open-source strategy.",
+    "forProfit": "Product and systems strategy for robotics and AI teams—bridging human-centered research, UX prototyping, and pragmatic engineering.",
+    "nonProfit": "Open-source software architecture, research-to-practice translation, community ecosystems, and grant-aligned technical advising."
+  },
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/saadelbeleidy/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy"
+    },
+    {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?user=d7DYSvcAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "href": "https://orcid.org/0000-0003-1106-9807"
+    },
+    {
+      "label": "ResearchGate",
+      "href": "https://www.researchgate.net/profile/Saad-Elbeleidy"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "Native or bilingual"
+    },
+    {
+      "name": "Arabic",
+      "level": "Native or bilingual"
+    },
+    {
+      "name": "French",
+      "level": "Elementary"
+    }
+  ]
+}

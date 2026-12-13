@@ -1,0 +1,18 @@
+{
+  "id": "protagonist",
+  "role": "Data Science Intern",
+  "organization": "Protagonist Technology (formerly Monitor 360)",
+  "period": "May 2017 – Aug 2017",
+  "location": "San Francisco Bay Area",
+  "lenses": [
+    "Engineering",
+    "Research"
+  ],
+  "hidden": true,
+  "summary": "Prototyped narrative-identification ML pipelines and redesigned data science software architecture for microservices integration.",
+  "highlights": [
+    "Improved algorithm computational efficiency, achieving up to a 60% runtime reduction in one pipeline.",
+    "Built custom supervised auto-ML functions, clustering/dimensionality-reduction evaluations, and an MVP to validate upcoming features prior to full engineering investment."
+  ],
+  "order": 11
+}

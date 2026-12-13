@@ -1,0 +1,17 @@
+{
+  "id": "admiral",
+  "role": "Sr. Machine Learning Engineer / Sr. Technical Product Manager",
+  "organization": "Admiral",
+  "period": "Jun 2022 – Nov 2023",
+  "lenses": [
+    "Engineering",
+    "Leadership"
+  ],
+  "summary": "Bridged applied machine learning engineering and technical product management at Admiral (The Visitor Relationship Management Company).",
+  "highlights": [
+    "Led cross-functional product and machine learning initiatives aligning modeling work with customer and platform outcomes.",
+    "Balanced technical architecture decisions with product roadmap prioritization across engineering stakeholders."
+  ],
+  "hidden": false,
+  "order": 6
+}

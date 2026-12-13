@@ -1,0 +1,16 @@
+{
+  "id": "ritetag",
+  "role": "Software Engineer",
+  "organization": "RiteTag",
+  "period": "Nov 2015 – Jul 2016",
+  "lenses": [
+    "Engineering"
+  ],
+  "summary": "Developed full-stack features across PHP (Nette), Node.js/Express, and Java on a distributed team; started as a 3-month intern and grew to mentor interns.",
+  "highlights": [
+    "Redesigned high-traffic external analytics pages alongside the pricing and trial flow to improve user conversion.",
+    "Built an automated Twitter bot responding to customer requests with generated imagery and links."
+  ],
+  "hidden": false,
+  "order": 12
+}

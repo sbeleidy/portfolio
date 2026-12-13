@@ -1,0 +1,22 @@
+{
+  "id": "merror-me",
+  "name": "merror.me",
+  "role": "Creator",
+  "section": "fun",
+  "description": "A playful minimalist browser mirror built as a web component.",
+  "tags": [
+    "Web App",
+    "Experiment"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "href": "https://merror.me"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/merror.me"
+    }
+  ],
+  "order": 18
+}

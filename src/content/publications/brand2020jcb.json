@@ -1,0 +1,26 @@
+{
+  "id": "brand2020jcb",
+  "title": "Learning Robust Multilabel Sample Specific Distances for Identifying HIV-1 Drug Resistance",
+  "type": "full-paper",
+  "authors": [
+    "Lodewijk Brand",
+    "Xue Yang",
+    "Kai Liu",
+    "Saad Elbeleidy",
+    "Hua Wang",
+    "Hao Zhang",
+    "Feiping Nie"
+  ],
+  "venue": "Journal of Computational Biology, Vol. 27, No. 4, pp. 655–672",
+  "venueShort": "JCB",
+  "year": 2020,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1089/cmb.2019.0329"
+  },
+  "bibtex": "@article{brand2020learning,\n  author  = {Brand, Lodewijk and Yang, Xue and Liu, Kai and Elbeleidy, Saad and Wang, Hua and Zhang, Hao and Nie, Feiping},\n  title   = {Learning Robust Multilabel Sample Specific Distances for Identifying HIV-1 Drug Resistance},\n  journal = {Journal of Computational Biology},\n  volume  = {27},\n  number  = {4},\n  pages   = {655--672},\n  year    = {2020},\n  doi     = {10.1089/cmb.2019.0329}\n}",
+  "order": 24
+}

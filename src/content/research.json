@@ -1,0 +1,66 @@
+{
+  "title": "Research Philosophy & Values",
+  "subtitle": "Raising the floor of human-robot interaction by centering the people behind the robots.",
+  "intro": [
+    "Socially assistive robotics—the study of robots that support people through social interaction rather than physical manipulation—has demonstrated clear value across therapy, special education, and everyday human-robot interaction. Much of the field pursues fully autonomous robots as an implicit default, optimizing for technical capability in controlled laboratory settings.",
+    "However, real-world deployments rarely succeed because a robot acts alone. In practice, robots work when domain experts—therapists, educators, facilitators, and caregivers—can shape, guide, and adapt the interaction to the people in front of them. My research focuses on designing tools, representations, and open infrastructure for those people."
+  ],
+  "principles": [
+    {
+      "id": "human-agency",
+      "title": "1. Center human agency over assumed autonomy",
+      "lead": "Autonomy is a design trade-off, not an inevitable goal.",
+      "body": [
+        "In safety-critical, relational, and neurodiversity-affirming settings, human judgment, empathy, and accountability are core features of care rather than bottlenecks to automate away. Reviewing Socially Assistive Robotics literature against level-of-autonomy guidelines showed that a plurality of systems pursue autonomy without explicit justification—even where human-in-the-loop control is both more ethical and more practical.",
+        "Rather than treating teleoperation as a temporary Wizard-of-Oz stand-in, I treat domain experts who operate robots—what I call Care Wizards—as primary users whose agency ought to be preserved and amplified."
+      ]
+    },
+    {
+      "id": "invisible-labor",
+      "title": "2. Surface invisible labor across the full lifecycle",
+      "lead": "The live interaction is only half of the work.",
+      "body": [
+        "Most human-robot interaction research examines the \"inner cycle\": the minutes when a robot speaks or moves in front of a child or participant. Yet interviews and usability studies with experienced therapists and special educators reveal an equally demanding \"outer cycle\" of preparation, dialogue authoring, troubleshooting, session documentation, and evaluation.",
+        "When software tools ignore that outer cycle, practitioners absorb the cost as uncompensated invisible labor—or abandon the robot altogether. Designing sustainable systems requires making these backstage workflows visible through methods like service blueprinting, familiar connection metaphors, and respect for client privacy and professional boundaries."
+      ]
+    },
+    {
+      "id": "openness-interoperability",
+      "title": "3. Build open, modular, interoperable tools",
+      "lead": "Lowering barriers to entry raises the floor for everyone.",
+      "body": [
+        "Closed silos and brittle one-off prototypes keep social robotics confined to well-funded labs and force practitioners and researchers to rebuild the same plumbing repeatedly. Meanwhile, different stakeholders—end-user authors, teleoperators, animators, and autonomous system developers—legitimately need different abstractions.",
+        "Instead of forcing every role into a single rigid paradigm, my work focuses on modular open-source infrastructure and shared conceptual representations that let systems \"agree to disagree\" while remaining interoperable. At Peerbots, Semio Community, and through Vizij, this translates directly into free tools that turn everyday screens into expressive robot faces and let non-engineers author and share interactive content."
+      ]
+    },
+    {
+      "id": "deployment-reality",
+      "title": "4. Ground research in deployment constraints—and pair critique with artifacts",
+      "lead": "Critique alone does not change practice; usable systems do.",
+      "body": [
+        "Whether studying special-education classrooms or interviewing industry decision-makers building commercial humanoids, real-world adoption is shaped by operational constraints: cost, reliability, safety, onboarding time, and organizational alignment. Understanding those constraints honestly—without dismissing practitioner priorities—clarifies where research and industry diverge and where collaboration is most productive.",
+        "Across academic papers, workshops, and open-source software, I aim to pair every diagnosis of a gap with concrete frameworks, guidelines, or working reference implementations that others can adopt, critique, and extend."
+      ]
+    }
+  ],
+  "dissertation": {
+    "title": "Designing Tools for Care Wizards: Centering the people behind Socially Assistive Robots to design successful robotics systems",
+    "venue": "PhD Dissertation · MIRRORLab, Colorado School of Mines (2024)",
+    "summary": "Synthesizes archival usage analysis, practitioner interviews, novice group usability studies, service blueprinting, and authoring interface prototypes into a systems-level foundation for supporting people who operate socially assistive robots in practice.",
+    "href": "https://mirrorlab.mines.edu/publications/elbeleidy2024dissertation/"
+  },
+  "currentDirections": [
+    {
+      "label": "Expressive Robot Faces (Vizij)",
+      "description": "Standardized, open-source rigging, animation, and cross-platform rendering infrastructure for screen-based robot faces—alongside replication studies on how facial cues shape perception."
+    },
+    {
+      "label": "Industry Adoption of Social Robotics",
+      "description": "Understanding how operational constraints, safety, cost, and organizational strategy shape whether and how humanoid robotics teams adopt expressive communication modalities."
+    },
+    {
+      "label": "End-User Authoring & Unified Action Representations",
+      "description": "Bridging end-user authoring, teleoperation, and autonomous planning so domain experts can create robot behaviors once and deploy them flexibly."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "smith2022cogsci",
+  "title": "Leveraging Intentional Factors and Task Context to Predict Linguistic Norm Adherence",
+  "type": "full-paper",
+  "authors": [
+    "Cailyn Smith*",
+    "Charlotte Gorgemans*",
+    "Ruchen Wen",
+    "Saad Elbeleidy",
+    "Sayanti Roy",
+    "Tom Williams"
+  ],
+  "venue": "Proceedings of the 44th Annual Meeting of the Cognitive Science Society (CogSci ’22)",
+  "venueShort": "CogSci",
+  "year": 2022,
+  "category": "hri",
+  "topics": [
+    "Dialogue & Norms"
+  ],
+  "links": {
+    "pdf": "https://escholarship.org/uc/item/6221k0zb"
+  },
+  "bibtex": "@inproceedings{smith2022leveraging,\n  author    = {Smith, Cailyn and Gorgemans, Charlotte and Wen, Ruchen and Elbeleidy, Saad and Roy, Sayanti and Williams, Tom},\n  title     = {Leveraging Intentional Factors and Task Context to Predict Linguistic Norm Adherence},\n  booktitle = {Proceedings of the Annual Meeting of the Cognitive Science Society},\n  volume    = {44},\n  year      = {2022}\n}",
+  "order": 14
+}

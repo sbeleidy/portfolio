@@ -1,0 +1,26 @@
+{
+  "id": "lu2021tbme",
+  "title": "Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions",
+  "type": "full-paper",
+  "authors": [
+    "Lyujian Lu",
+    "Saad Elbeleidy",
+    "Lauren Baker",
+    "Hua Wang",
+    "Heng Huang",
+    "Li Shen"
+  ],
+  "venue": "IEEE Transactions on Biomedical Engineering (TBME), Vol. 68, No. 11, pp. 3336–3346",
+  "venueShort": "IEEE TBME",
+  "year": 2021,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1109/TBME.2021.3070875",
+    "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8580961/"
+  },
+  "bibtex": "@article{lu2021improved,\n  author  = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren and Wang, Hua and Huang, Heng and Shen, Li},\n  title   = {Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions},\n  journal = {IEEE Transactions on Biomedical Engineering},\n  volume  = {68},\n  number  = {11},\n  pages   = {3336--3346},\n  year    = {2021},\n  doi     = {10.1109/TBME.2021.3070875}\n}",
+  "order": 21
+}

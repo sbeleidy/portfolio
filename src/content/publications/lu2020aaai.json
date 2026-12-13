@@ -1,0 +1,23 @@
+{
+  "id": "lu2020aaai",
+  "title": "Learning Multi-Modal Biomarker Representations via Globally Aligned Longitudinal Enrichments",
+  "type": "full-paper",
+  "authors": [
+    "Lyujian Lu",
+    "Saad Elbeleidy",
+    "Lauren Zoe Baker",
+    "Hua Wang"
+  ],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI ’20)",
+  "venueShort": "AAAI",
+  "year": 2020,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "pdf": "https://ojs.aaai.org/index.php/AAAI/article/view/5426"
+  },
+  "bibtex": "@inproceedings{lu2020learning,\n  author    = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren Zoe and Wang, Hua},\n  title     = {Learning Multi-Modal Biomarker Representations via Globally Aligned Longitudinal Enrichments},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  year      = {2020}\n}",
+  "order": 25
+}

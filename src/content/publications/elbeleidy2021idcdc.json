@@ -1,0 +1,20 @@
+{
+  "id": "elbeleidy2021idcdc",
+  "title": "Towards Effective Robot-Teleoperation in Therapy for Children with Autism",
+  "type": "doctoral-consortium",
+  "authors": [
+    "Saad Elbeleidy"
+  ],
+  "venue": "Doctoral Consortium at ACM IDC ’21",
+  "venueShort": "IDC DC",
+  "year": 2021,
+  "category": "hri",
+  "topics": [
+    "Teleoperation & Care Wizards"
+  ],
+  "links": {
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2021idc-dc/"
+  },
+  "bibtex": "@inproceedings{elbeleidy2021towards,\n  author    = {Elbeleidy, Saad},\n  title     = {Towards Effective Robot-Teleoperation in Therapy for Children with Autism},\n  booktitle = {Proceedings of the 20th Annual ACM Interaction Design and Children Conference (IDC '21)},\n  year      = {2021}\n}",
+  "order": 20
+}

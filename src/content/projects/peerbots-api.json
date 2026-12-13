@@ -1,0 +1,23 @@
+{
+  "id": "peerbots-api",
+  "name": "Peerbots API & Developer Tools",
+  "role": "Technical Lead",
+  "section": "work",
+  "description": "Developer API documentation and sample integrations enabling external apps, research pipelines, and automation tools to control Peerbots robots programmatically.",
+  "tags": [
+    "Peerbots",
+    "API",
+    "Developer Tools"
+  ],
+  "links": [
+    {
+      "label": "API Docs",
+      "href": "https://api.peerbots.org/docs"
+    },
+    {
+      "label": "Samples",
+      "href": "https://github.com/PEERbots/api-samples"
+    }
+  ],
+  "order": 7
+}

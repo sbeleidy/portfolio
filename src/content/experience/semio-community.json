@@ -1,0 +1,28 @@
+{
+  "id": "semio-community",
+  "role": "Deputy Executive Director",
+  "organization": "Semio Community",
+  "organizationUrl": "https://semio.community",
+  "period": "Sep 2026 – Present",
+  "lenses": [
+    "Leadership",
+    "Research"
+  ],
+  "summary": "Advancing open-source social robotics infrastructure, community-led tooling, and shared research ecosystems across academic and nonprofit partners.",
+  "highlights": [
+    "Co-stewarding open-source social robotics initiatives, including the Vizij expressive robot face ecosystem and Quori community collaborations.",
+    "Supporting cross-institutional research partnerships, fellowships, and open standards for social robot development."
+  ],
+  "links": [
+    {
+      "label": "Semio Community",
+      "href": "https://semio.community"
+    },
+    {
+      "label": "Vizij",
+      "href": "https://vizij.ai"
+    }
+  ],
+  "hidden": false,
+  "order": 1
+}

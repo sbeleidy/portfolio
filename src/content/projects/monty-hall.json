@@ -1,0 +1,18 @@
+{
+  "id": "monty-hall",
+  "name": "Monty Hall Simulation",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Small browser simulation for playing through and visualizing the Monty Hall probability puzzle.",
+  "tags": [
+    "Simulation",
+    "Probability"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/Monty-Hall-Simulation"
+    }
+  ],
+  "order": 21
+}

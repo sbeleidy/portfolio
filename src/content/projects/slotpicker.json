@@ -1,0 +1,18 @@
+{
+  "id": "slotpicker",
+  "name": "SlotPicker (Calendar Availability Helper)",
+  "role": "Creator",
+  "section": "fun",
+  "description": "Multi-calendar web app for dragging across open time windows and generating clean, time-zone-aware availability lists.",
+  "tags": [
+    "Web App",
+    "Productivity"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/calendar-availability-helper"
+    }
+  ],
+  "order": 13
+}

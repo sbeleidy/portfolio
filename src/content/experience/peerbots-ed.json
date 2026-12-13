@@ -1,0 +1,30 @@
+{
+  "id": "peerbots-ed",
+  "role": "Executive Director & President",
+  "organization": "Peerbots",
+  "organizationUrl": "https://peerbots.org",
+  "period": "Mar 2024 – Present",
+  "lenses": [
+    "Leadership",
+    "Research",
+    "Engineering"
+  ],
+  "summary": "Leading a 501(c)(3) research-informed software nonprofit building accessible social robot tools powered by domain experts—teachers, therapists, artists, and researchers. (Board Member since Jul 2022.)",
+  "highlights": [
+    "Directing product, engineering, research, and organizational strategy for the free Peerbots Face, Robot Controller, Content Marketplace, and Moddy modular robot hardware.",
+    "Launched and mentor the annual Peerbots Research Fellowship supporting early-career HRI scholars translating research into open-source tools.",
+    "Contributor to Vizij, an open-source pipeline for designing, rigging, and deploying rendered robot faces."
+  ],
+  "links": [
+    {
+      "label": "peerbots.org",
+      "href": "https://peerbots.org"
+    },
+    {
+      "label": "Research & Fellowship",
+      "href": "https://peerbots.org/research"
+    }
+  ],
+  "hidden": false,
+  "order": 3
+}

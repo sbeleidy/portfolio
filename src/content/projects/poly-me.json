@@ -1,0 +1,18 @@
+{
+  "id": "poly-me",
+  "name": "Poly-Me",
+  "role": "Creator",
+  "section": "fun",
+  "description": "An early web-component interactive résumé built with Polymer—a playful predecessor to this site’s CV.",
+  "tags": [
+    "Web Components",
+    "Archive"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/sbeleidy/poly-me"
+    }
+  ],
+  "order": 19
+}

@@ -1,0 +1,23 @@
+{
+  "id": "lu2021tmi",
+  "title": "Predicting Cognitive Declines Using Longitudinally Enriched Representations for Imaging Biomarkers",
+  "type": "full-paper",
+  "authors": [
+    "Lyujian Lu",
+    "Saad Elbeleidy",
+    "Lauren Zoe Baker",
+    "Hua Wang"
+  ],
+  "venue": "IEEE Transactions on Medical Imaging (TMI), Vol. 40, No. 3, pp. 891–904",
+  "venueShort": "IEEE TMI",
+  "year": 2021,
+  "category": "ml",
+  "topics": [
+    "Machine Learning"
+  ],
+  "links": {
+    "doi": "https://doi.org/10.1109/TMI.2020.3041227"
+  },
+  "bibtex": "@article{lu2021predicting,\n  author  = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren Zoe and Wang, Hua},\n  title   = {Predicting Cognitive Declines Using Longitudinally Enriched Representations for Imaging Biomarkers},\n  journal = {IEEE Transactions on Medical Imaging},\n  volume  = {40},\n  number  = {3},\n  pages   = {891--904},\n  year    = {2021},\n  doi     = {10.1109/TMI.2020.3041227}\n}",
+  "order": 22
+}
