@@ -7,7 +7,7 @@
     "Elizabeth Reddy",
     "Tom Williams"
   ],
-  "venue": "2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)",
+  "venue": "2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), pp. 2462–2469",
   "venueShort": "RO-MAN",
   "year": 2023,
   "category": "hri",
@@ -16,8 +16,9 @@
     "End-User Authoring"
   ],
   "links": {
-    "studyPage": "https://mirrorlab.mines.edu/publications/"
+    "studyPage": "https://mirrorlab.mines.edu/publications/",
+    "doi": "https://doi.org/10.1109/RO-MAN57019.2023.10309399"
   },
-  "bibtex": "@inproceedings{elbeleidy2023invisible,\n  author    = {Elbeleidy, Saad and Reddy, Elizabeth and Williams, Tom},\n  title     = {The Invisible Labor of Authoring Dialogue for Teleoperated Socially Assistive Robots},\n  booktitle = {2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2023}\n}",
+  "bibtex": "@inproceedings{elbeleidy2023invisible,\n  author    = {Elbeleidy, Saad and Reddy, Elizabeth and Williams, Tom},\n  title     = {The Invisible Labor of Authoring Dialogue for Teleoperated Socially Assistive Robots},\n  booktitle = {2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2023},\n  pages     = {2462--2469},\n  doi       = {10.1109/RO-MAN57019.2023.10309399}\n}",
   "order": 12
 }

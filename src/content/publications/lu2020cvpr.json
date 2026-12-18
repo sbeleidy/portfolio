@@ -8,7 +8,7 @@
     "Saad Elbeleidy",
     "Feiping Nie"
   ],
-  "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR ’20), pp. 4827–4836",
+  "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR ’20), pp. 4826–4835",
   "venueShort": "CVPR",
   "year": 2020,
   "category": "ml",
@@ -16,8 +16,9 @@
     "Machine Learning"
   ],
   "links": {
-    "pdf": "https://openaccess.thecvf.com/content_CVPR_2020/html/Lu_Predicting_Cognitive_Declines_Using_Longitudinally_Enriched_Representations_for_Imaging_Biomarkers_CVPR_2020_paper.html"
+    "pdf": "https://openaccess.thecvf.com/content_CVPR_2020/html/Lu_Predicting_Cognitive_Declines_Using_Longitudinally_Enriched_Representations_for_Imaging_Biomarkers_CVPR_2020_paper.html",
+    "doi": "https://doi.org/10.1109/CVPR42600.2020.00488"
   },
-  "bibtex": "@inproceedings{lu2020predicting,\n  author    = {Lu, Lyujian and Wang, Hua and Elbeleidy, Saad and Nie, Feiping},\n  title     = {Predicting Cognitive Declines Using Longitudinally Enriched Representations for Imaging Biomarkers},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  year      = {2020},\n  pages     = {4827--4836}\n}",
+  "bibtex": "@inproceedings{lu2020predicting,\n  author    = {Lu, Lyujian and Wang, Hua and Elbeleidy, Saad and Nie, Feiping},\n  title     = {Predicting Cognitive Declines Using Longitudinally Enriched Representations for Imaging Biomarkers},\n  booktitle = {2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  year      = {2020},\n  pages     = {4826--4835},\n  doi       = {10.1109/CVPR42600.2020.00488}\n}",
   "order": 23
 }

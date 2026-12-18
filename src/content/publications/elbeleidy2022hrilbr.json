@@ -8,7 +8,7 @@
     "Dan Liu",
     "Tom Williams"
   ],
-  "venue": "Companion Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (HRI ’22 LBR)",
+  "venue": "2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI ’22 LBR), pp. 750–753",
   "venueShort": "HRI LBR",
   "year": 2022,
   "category": "hri",
@@ -16,8 +16,9 @@
     "Teleoperation & Care Wizards"
   ],
   "links": {
-    "studyPage": "https://www.researchgate.net/publication/357975651_Robot_Teleoperation_Interfaces_for_Customized_Therapy_for_Autistic_Children"
+    "studyPage": "https://www.researchgate.net/publication/357975651_Robot_Teleoperation_Interfaces_for_Customized_Therapy_for_Autistic_Children",
+    "doi": "https://doi.org/10.1109/HRI53351.2022.9889593"
   },
-  "bibtex": "@inproceedings{elbeleidy2022customized,\n  author    = {Elbeleidy, Saad and Jadhav, Aryaman and Liu, Dan and Williams, Tom},\n  title     = {Robot Teleoperation Interfaces for Customized Therapy for Autistic Children},\n  booktitle = {Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (HRI '22)},\n  year      = {2022}\n}",
+  "bibtex": "@inproceedings{elbeleidy2022robot,\n  author    = {Elbeleidy, Saad and Jadhav, Aryaman and Liu, Dan and Williams, Tom},\n  title     = {Robot Teleoperation Interfaces for Customized Therapy for Autistic Children},\n  booktitle = {2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI)},\n  year      = {2022},\n  pages     = {750--753},\n  doi       = {10.1109/HRI53351.2022.9889593}\n}",
   "order": 16
 }

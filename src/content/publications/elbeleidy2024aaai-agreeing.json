@@ -6,7 +6,7 @@
     "Saad Elbeleidy",
     "Jason R. Wilson"
   ],
-  "venue": "Proceedings of the AAAI Symposium Series, pp. 346–352",
+  "venue": "Proceedings of the AAAI Symposium Series, Vol. 4, No. 1, pp. 346–352",
   "venueShort": "AAAI Symposium",
   "year": 2024,
   "category": "hri",
@@ -14,8 +14,9 @@
     "End-User Authoring"
   ],
   "links": {
-    "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/31815"
+    "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/31815",
+    "doi": "https://doi.org/10.1609/aaaiss.v4i1.31815"
   },
-  "bibtex": "@inproceedings{elbeleidy2024agreeing,\n  author    = {Elbeleidy, Saad and Wilson, Jason R.},\n  title     = {Agreeing to Disagree: Translating Representations to Uncover a Unified Representation for Social Robot Actions},\n  booktitle = {Proceedings of the AAAI Symposium Series},\n  year      = {2024},\n  pages     = {346--352}\n}",
+  "bibtex": "@inproceedings{elbeleidy2024agreeing,\n  author    = {Elbeleidy, Saad and Wilson, Jason R.},\n  title     = {Agreeing to Disagree: Translating Representations to Uncover a Unified Representation for Social Robot Actions},\n  booktitle = {Proceedings of the AAAI Symposium Series},\n  volume    = {4},\n  number    = {1},\n  year      = {2024},\n  pages     = {346--352},\n  doi       = {10.1609/aaaiss.v4i1.31815}\n}",
   "order": 6
 }

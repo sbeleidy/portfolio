@@ -10,7 +10,7 @@
     "Elizabeth Reddy",
     "Tom Williams"
   ],
-  "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW2), Vol. 7, Article 326, pp. 1–27",
+  "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW2), Vol. 7, Article 326, pp. 1–33",
   "venueShort": "CSCW",
   "year": 2023,
   "category": "hri",
@@ -20,6 +20,6 @@
   "links": {
     "doi": "https://doi.org/10.1145/3610175"
   },
-  "bibtex": "@article{elbeleidy2023beyond,\n  author  = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Do, Ellen Yi-Luen and Reddy, Elizabeth and Williams, Tom},\n  title   = {Beyond the Session: Centering Teleoperators in Socially Assistive Robot-Child Interactions Reveals the Bigger Picture},\n  journal = {Proceedings of the ACM on Human-Computer Interaction},\n  volume  = {7},\n  number  = {CSCW2},\n  articleno = {326},\n  pages   = {1--27},\n  year    = {2023},\n  doi     = {10.1145/3610175}\n}",
+  "bibtex": "@article{elbeleidy2023beyond,\n  author  = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Do, Ellen Yi-Luen and Reddy, Elizabeth and Williams, Tom},\n  title   = {Beyond the Session: Centering Teleoperators in Socially Assistive Robot-Child Interactions Reveals the Bigger Picture},\n  journal = {Proceedings of the ACM on Human-Computer Interaction},\n  volume  = {7},\n  number  = {CSCW2},\n  pages   = {1--33},\n  year    = {2023},\n  doi     = {10.1145/3610175}\n}",
   "order": 11
 }

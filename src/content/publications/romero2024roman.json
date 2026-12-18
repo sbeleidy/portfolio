@@ -15,8 +15,9 @@
     "Teleoperation & Care Wizards"
   ],
   "links": {
-    "studyPage": "https://mirrorlab.mines.edu/publications/romero2024roman/"
+    "studyPage": "https://mirrorlab.mines.edu/publications/romero2024roman/",
+    "doi": "https://doi.org/10.1109/RO-MAN60168.2024.10731220"
   },
-  "bibtex": "@inproceedings{romero2024understanding,\n  author    = {Romero, Shane and Elbeleidy, Saad and Williams, Tom},\n  title     = {Understanding Barriers to Entry and Invisible Labor for Educational Care Wizards},\n  booktitle = {2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2024},\n  pages     = {1287--1293}\n}",
+  "bibtex": "@inproceedings{romero2024understanding,\n  author    = {Romero, Shane and Elbeleidy, Saad and Williams, Tom},\n  title     = {Understanding Barriers to Entry and Invisible Labor for Educational Care Wizards},\n  booktitle = {2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2024},\n  pages     = {1287--1293},\n  doi       = {10.1109/RO-MAN60168.2024.10731220}\n}",
   "order": 8
 }

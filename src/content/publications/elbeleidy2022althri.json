@@ -20,6 +20,6 @@
     "video": "https://www.youtube.com/watch?v=dXaLc_H52AY",
     "blog": "https://medium.com/mines-robotics/the-future-of-socially-assistive-robots-need-not-be-autonomous-b1dbaa095371"
   },
-  "bibtex": "@inproceedings{elbeleidy2022practical,\n  author    = {Elbeleidy, Saad and Mott, Terran and Williams, Tom},\n  title     = {Practical, Ethical, and Overlooked: Teleoperated Socially Assistive Robots in the Quest for Autonomy},\n  booktitle = {Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (HRI '22)},\n  year      = {2022},\n  pages     = {577--587},\n  doi       = {10.1109/HRI53351.2022.9889573}\n}",
+  "bibtex": "@inproceedings{elbeleidy2022practical_althri,\n  author    = {Elbeleidy, Saad and Mott, Terran and Williams, Tom},\n  title     = {Practical, Ethical, and Overlooked: Teleoperated Socially Assistive Robots in the Quest for Autonomy},\n  booktitle = {Proceedings of the 2022 ACM/IEEE International Conference on Human-Robot Interaction (HRI '22)},\n  year      = {2022},\n  pages     = {577--587},\n  doi       = {10.1109/HRI53351.2022.9889573}\n}",
   "order": 15
 }

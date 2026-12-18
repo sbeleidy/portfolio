@@ -10,7 +10,7 @@
     "Heng Huang",
     "Li Shen"
   ],
-  "venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI ’19)",
+  "venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI ’19), LNCS Vol. 11767, pp. 140–148",
   "venueShort": "MICCAI",
   "year": 2019,
   "category": "ml",
@@ -18,8 +18,9 @@
     "Machine Learning"
   ],
   "links": {
-    "studyPage": "http://minds.mines.edu/people/saad"
+    "studyPage": "http://minds.mines.edu/people/saad",
+    "doi": "https://doi.org/10.1007/978-3-030-32251-9_16"
   },
-  "bibtex": "@inproceedings{lu2019improved,\n  author    = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren and Wang, Hua and Huang, Heng and Shen, Li},\n  title     = {Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention (MICCAI)},\n  year      = {2019}\n}",
+  "bibtex": "@inproceedings{lu2019improved,\n  author    = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren and Wang, Hua and Huang, Heng and Shen, Li},\n  title     = {Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention (MICCAI 2019)},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {11767},\n  year      = {2019},\n  pages     = {140--148},\n  doi       = {10.1007/978-3-030-32251-9_16}\n}",
   "order": 26
 }

@@ -16,8 +16,9 @@
     "Teleoperation & Care Wizards"
   ],
   "links": {
-    "studyPage": "https://www.researchgate.net/publication/361771069_Practical_Considerations_for_Deploying_Robot_Teleoperation_in_Therapy_and_Telehealth"
+    "studyPage": "https://www.researchgate.net/publication/361771069_Practical_Considerations_for_Deploying_Robot_Teleoperation_in_Therapy_and_Telehealth",
+    "doi": "https://doi.org/10.1109/RO-MAN53752.2022.9900526"
   },
-  "bibtex": "@inproceedings{elbeleidy2022practical_roman,\n  author    = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Williams, Tom},\n  title     = {Practical Considerations for Deploying Robot Teleoperation in Therapy and Telehealth},\n  booktitle = {2022 31st IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2022},\n  pages     = {977--984}\n}",
+  "bibtex": "@inproceedings{elbeleidy2022practical_roman,\n  author    = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Williams, Tom},\n  title     = {Practical Considerations for Deploying Robot Teleoperation in Therapy and Telehealth},\n  booktitle = {2022 31st IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2022},\n  pages     = {977--984},\n  doi       = {10.1109/RO-MAN53752.2022.9900526}\n}",
   "order": 13
 }

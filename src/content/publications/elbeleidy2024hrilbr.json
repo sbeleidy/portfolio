@@ -7,7 +7,7 @@
     "Michelle Lieng",
     "Tom Williams"
   ],
-  "venue": "Companion Proceedings of the 2024 ACM/IEEE International Conference on Human-Robot Interaction (HRI ’24 LBR)",
+  "venue": "Companion Proceedings of the 2024 ACM/IEEE International Conference on Human-Robot Interaction (HRI ’24 LBR), pp. 442–446",
   "venueShort": "HRI LBR",
   "year": 2024,
   "category": "hri",
@@ -19,6 +19,6 @@
     "doi": "https://doi.org/10.1145/3610978.3640555",
     "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hrilbr/"
   },
-  "bibtex": "@inproceedings{elbeleidy2024dialogue,\n  author    = {Elbeleidy, Saad and Lieng, Michelle and Williams, Tom},\n  title     = {A Robot Dialogue Authoring Interface with Smart Capabilities},\n  booktitle = {Companion Proceedings of the 2024 ACM/IEEE International Conference on Human-Robot Interaction (HRI '24)},\n  year      = {2024},\n  doi       = {10.1145/3610978.3640555}\n}",
+  "bibtex": "@inproceedings{elbeleidy2024dialogue,\n  author    = {Elbeleidy, Saad and Lieng, Michelle and Williams, Tom},\n  title     = {A Robot Dialogue Authoring Interface with Smart Capabilities},\n  booktitle = {Companion of the 2024 ACM/IEEE International Conference on Human-Robot Interaction (HRI '24)},\n  year      = {2024},\n  pages     = {442--446},\n  doi       = {10.1145/3610978.3640555}\n}",
   "order": 9
 }
