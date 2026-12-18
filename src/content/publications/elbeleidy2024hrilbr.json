@@ -15,9 +15,11 @@
     "End-User Authoring",
     "Teleoperation & Care Wizards"
   ],
+  "abstract": "Researchers have called for the development of dedicated authoring interfaces that can support caregivers in authoring socially assistive robot content. In this paper, we present an authoring interface specifically designed for authoring robot dialogue for reading a book with a child. Our interface incorporates past research on Socially Assistive Robot dialogue and introduces some automatic capabilities aimed at speeding content authoring. We discuss key challenges that arose while working on this interface and describe future work to evaluate, improve, and generalize this interface.",
   "links": {
     "doi": "https://doi.org/10.1145/3610978.3640555",
-    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hrilbr/"
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hrilbr/",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640555"
   },
   "bibtex": "@inproceedings{elbeleidy2024dialogue,\n  author    = {Elbeleidy, Saad and Lieng, Michelle and Williams, Tom},\n  title     = {A Robot Dialogue Authoring Interface with Smart Capabilities},\n  booktitle = {Companion of the 2024 ACM/IEEE International Conference on Human-Robot Interaction (HRI '24)},\n  year      = {2024},\n  pages     = {442--446},\n  doi       = {10.1145/3610978.3640555}\n}",
   "order": 9

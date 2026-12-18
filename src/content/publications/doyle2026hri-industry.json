@@ -14,8 +14,10 @@
   "topics": [
     "Humanoid Adoption"
   ],
+  "abstract": "Humanoid robots are increasingly expected to function in everyday social settings, yet many commercial prototypes intentionally limit expressive features, such as faces or gestures. While human-robot interaction research highlights the benefits of such modalities, real-world deployment demands often drive different choices. This white paper draws on interviews with 12 industry professionals involved in the development of humanoid robots to examine how communication features are evaluated during adoption decisions. We found that operational constraints related to technical feasibility, cost, safety, reliability, and organizational strategy frequently outweigh the potential social benefits of adopting new modalities. This white paper presents a grounded view of how industry decision-makers navigate trade-offs that shape the design of humanoid robots in real-world settings.",
   "links": {
-    "studyPage": "https://peerbots.org/research/publications"
+    "studyPage": "https://peerbots.org/research/publications",
+    "pdf": "https://www.researchgate.net/publication/401852380_Operational_Constraints_vs_Social_Benefits_Trade-offs_Shaping_Industry_Adoption_of_Humanoid_Communication_Modalities"
   },
   "bibtex": "@inproceedings{doyle2026operational,\n  author    = {Doyle, Dylan Thomas and Mead, Ross and Elbeleidy, Saad},\n  title     = {Operational Constraints vs Social Benefits: Trade-offs Shaping Industry Adoption of Humanoid Communication Modalities},\n  booktitle = {2026 ACM/IEEE International Conference on Human-Robot Interaction (HRI '26 Industry Track)},\n  year      = {2026}\n}",
   "order": 2

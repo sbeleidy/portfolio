@@ -19,9 +19,10 @@
     "Expressive Faces",
     "End-User Authoring"
   ],
+  "abstract": "Screen-based rendered robot faces have become increasingly prevalent in social robotics as cost-effective, expressive alternatives to mechanical facial systems. However, infrastructure for designing, animating, and deploying these faces remains fragmented. In this work, we present Vizij, an open-source pipeline and authoring architecture for social robot faces that bridges real-time parametric animation with extensible hardware rendering.",
   "links": {
     "paperSite": "https://vizij.ai/",
-    "studyPage": "https://www.researchgate.net/publication/397497233_Vizij_Supporting_the_design_animation_and_deployment_of_rendered_robot_faces"
+    "pdf": "https://www.researchgate.net/publication/397497233_Vizij_Supporting_the_design_animation_and_deployment_of_rendered_robot_faces"
   },
   "bibtex": "@inproceedings{elbeleidy2025vizij,\n  author    = {Elbeleidy, Saad and Schoen, Andrew and Birmingham, Christopher and Ribeiro, Tiago and Pal{\\'e}ologue, Victor and Dooley, Douglas and Mead, Ross},\n  title     = {Vizij: Supporting the Design, Animation, and Deployment of Rendered Robot Faces},\n  booktitle = {Proceedings of the 3rd AAAI Fall Symposium on Unifying Representations for Robot Application Development (UR-RAD)},\n  year      = {2025}\n}",
   "order": 4

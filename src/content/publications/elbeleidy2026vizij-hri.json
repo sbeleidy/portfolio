@@ -18,9 +18,11 @@
   "topics": [
     "Expressive Faces"
   ],
+  "abstract": "Software infrastructure for rendered robot faces is fragmented, yet there are many open research questions to address regarding robot faces, emotional expression, gaze, and animation. In this workshop-tutorial hybrid, we invite researchers and practitioners interested in robot faces to share their expertise and learn about the Vizij open source ecosystem and how it can be used to define, animate and deploy expressive rendered robot faces fully integrated with various robot platforms. We will illustrate the full software pipeline required to implement an expressive social robot face starting from scratch and going all the way to defining and connecting a custom face to a real-time conversational engine. Participants will be able to follow along on their own devices viewing and controlling their custom rendered robot face. Participants will also hear from ecosystem partners who have begun integrating with Vizij and learn about best practices and lessons learned.",
   "links": {
     "paperSite": "https://vizij.ai/events/hri-2026-tutorial/",
-    "doi": "https://doi.org/10.1145/3776734.3789491"
+    "doi": "https://doi.org/10.1145/3776734.3789491",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3776734.3789491"
   },
   "bibtex": "@inproceedings{elbeleidy2026vizij,\n  author    = {Elbeleidy, Saad and Schoen, Andrew and Birmingham, Christopher and Ribeiro, Tiago and Pal{\\'e}ologue, Victor and Dooley, Douglas and Mead, Ross},\n  title     = {Vizij: A Workshop \\& Tutorial on Expressive Robot Faces},\n  booktitle = {Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (HRI '26)},\n  year      = {2026},\n  pages     = {1411--1413},\n  doi       = {10.1145/3776734.3789491}\n}",
   "order": 3

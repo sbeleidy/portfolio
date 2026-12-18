@@ -290,6 +290,7 @@ collections:
           - End-User Authoring
           - Dialogue & Norms
           - Machine Learning
+      - { name: abstract, label: Abstract, widget: text, required: false }
       - name: links
         label: Links
         widget: object

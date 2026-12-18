@@ -50,7 +50,9 @@ async function copyTextToClipboard(text: string): Promise<boolean> {
 
 function PublicationRow({ pub }: { pub: Publication }) {
   const [copied, setCopied] = useState(false)
+  const [showAbstract, setShowAbstract] = useState(false)
   const [showBibtex, setShowBibtex] = useState(false)
+  const hasAbstract = Boolean(pub.abstract?.trim())
   const hasBibtex = Boolean(pub.bibtex.trim())
 
   async function handleCopyBibtex() {
@@ -160,6 +162,18 @@ function PublicationRow({ pub }: { pub: Publication }) {
           </a>
         )}
 
+        {hasAbstract && (
+          <button
+            type="button"
+            aria-expanded={showAbstract}
+            aria-controls={`${pub.id}-abstract`}
+            onClick={() => setShowAbstract((v) => !v)}
+            className="text-neutral-500 hover:text-neutral-950 transition-colors cursor-pointer"
+          >
+            {showAbstract ? 'Hide Abstract' : 'Abstract'}
+          </button>
+        )}
+
         {hasBibtex && (
           <>
             <button
@@ -174,17 +188,30 @@ function PublicationRow({ pub }: { pub: Publication }) {
             <button
               type="button"
               aria-expanded={showBibtex}
+              aria-controls={`${pub.id}-bibtex`}
               onClick={() => setShowBibtex((v) => !v)}
               className="text-neutral-400 hover:text-neutral-900 transition-colors cursor-pointer"
             >
-              {showBibtex ? 'Hide' : 'BibTeX'}
+              {showBibtex ? 'Hide BibTeX' : 'BibTeX'}
             </button>
           </>
         )}
       </div>
 
+      {showAbstract && hasAbstract && (
+        <p
+          id={`${pub.id}-abstract`}
+          className="mt-3 p-3.5 bg-neutral-50 border border-neutral-200 rounded text-sm leading-relaxed text-neutral-600 whitespace-pre-line"
+        >
+          {pub.abstract}
+        </p>
+      )}
+
       {showBibtex && hasBibtex && (
-        <pre className="mt-3 p-3 bg-neutral-50 border border-neutral-200 rounded text-xs font-mono text-neutral-700 overflow-x-auto leading-relaxed">
+        <pre
+          id={`${pub.id}-bibtex`}
+          className="mt-3 p-3 bg-neutral-50 border border-neutral-200 rounded text-xs font-mono text-neutral-700 overflow-x-auto leading-relaxed"
+        >
           {pub.bibtex}
         </pre>
       )}

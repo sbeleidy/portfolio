@@ -15,9 +15,11 @@
   "topics": [
     "Teleoperation & Care Wizards"
   ],
+  "abstract": "Socially Assistive Robots (SARs) have shown promise, but there are still practical challenges to their widespread adoption. Recent research has demonstrated the advantages of teleoperated systems in this space and called for better guidelines for teleoperation interfaces. We ran group usability tests with therapists with no experience with robots to learn more about the challenges they face. We found that robot-novice therapists understand how robots can be effective in therapy. However, learning to use a robot interface can be challenging for new users. These challenges include the unfamiliar metaphors used for robot connection and the need to create, acquire, or share robot interaction content. We also identify users' needs that are perhaps non-obvious in a research context, such as privacy of client health information and professional boundaries with client families when using electronic tools. We make several recommendations based on analysis of our group usability tests: (1) developing dedicated interfaces for content authoring that account for caregiver technical expertise, (2) implementing content organization and sharing tools, (3) using connection metaphors that non-technical users may be more familiar with such as phone calls or web URLs, (4) considering user privacy in connection methods chosen, especially within telehealth. Most importantly, we encourage further research in SAR teleoperation that focuses on caregivers as teleoperators.",
   "links": {
     "studyPage": "https://www.researchgate.net/publication/361771069_Practical_Considerations_for_Deploying_Robot_Teleoperation_in_Therapy_and_Telehealth",
-    "doi": "https://doi.org/10.1109/RO-MAN53752.2022.9900526"
+    "doi": "https://doi.org/10.1109/RO-MAN53752.2022.9900526",
+    "pdf": "https://mirrorlab.mines.edu/wp-content/uploads/sites/198/2022/06/elbeleidyroman22_challenges.pdf"
   },
   "bibtex": "@inproceedings{elbeleidy2022practical_roman,\n  author    = {Elbeleidy, Saad and Mott, Terran and Liu, Dan and Williams, Tom},\n  title     = {Practical Considerations for Deploying Robot Teleoperation in Therapy and Telehealth},\n  booktitle = {2022 31st IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2022},\n  pages     = {977--984},\n  doi       = {10.1109/RO-MAN53752.2022.9900526}\n}",
   "order": 13

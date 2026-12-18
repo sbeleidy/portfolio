@@ -17,9 +17,11 @@
   "topics": [
     "Teleoperation & Care Wizards"
   ],
+  "abstract": "Wizard-of-Oz (WoZ) is one of the most widely used experimental methodologies across the field of Human-Robot Interaction (HRI), making WoZ teleoperation interfaces a critical tool for HRI research. Yet current WoZ teleoperation interfaces are overwhelmingly tailored towards a narrow set of HRI interaction paradigms. In this work, we conducted a set of interviews with HRI researchers to better understand the diversity of teleoperation needs across the HRI community. Our analysis highlighted (1) human challenges, with respect to wizards' expertise, the need for quick responses, and research participants' unpredictability; (2) robot challenges, with respect to robot malfunctions, delays, and robot-driven complexity, and (3) interaction challenges, with respect to researchers' varying control requirements and the need for precise experimental control. Moreover, our results revealed unexpected parallels between the experiences of HRI researchers and real-world teleoperators, which open up fundamentally new possibilities for future work in robot control interfaces and encourage radically different perspectives on what types of interfaces are even needed to best facilitate WoZ experimentation. Leveraging these insights, we recommend that WoZ interfaces (1) be designed with extensibility and customization in mind, (2) ease interaction management by accounting for unpredictability and multi-robot interactions, and (3) consider WoZ teleoperators beyond the context of experimentation.",
   "links": {
     "studyPage": "https://peerbots.org/research/publications",
-    "doi": "https://doi.org/10.1109/RO-MAN60168.2024.10731251"
+    "doi": "https://doi.org/10.1109/RO-MAN60168.2024.10731251",
+    "pdf": "https://www.researchgate.net/publication/381697843_Hardships_in_the_Land_of_Oz_Robot_Control_Challenges_Faced_by_HRI_Researchers_and_Real-World_Teleoperators"
   },
   "bibtex": "@inproceedings{bejarano2024hardships,\n  author    = {Bejarano, Alexandra and Elbeleidy, Saad and Mott, Terran and Negrete-Alamillo, Sebastian and Armenta, Luis Angel and Williams, Tom},\n  title     = {Hardships in the Land of Oz: Robot Control Challenges Faced by HRI Researchers and Real-World Teleoperators},\n  booktitle = {2024 33rd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},\n  year      = {2024},\n  pages     = {1914--1921},\n  doi       = {10.1109/RO-MAN60168.2024.10731251}\n}",
   "order": 7

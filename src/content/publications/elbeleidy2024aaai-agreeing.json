@@ -13,8 +13,9 @@
   "topics": [
     "End-User Authoring"
   ],
+  "abstract": "Researchers and designers of social robots often approach robot control system design from a single perspective; such as designing autonomous robots, teleoperated robots, or robots programmed by an end-user. While each design approach presents a tradeoff between some advantages and limitations, there is an opportunity to integrate these approaches where people benefit from the best-fit approach for their use case. In this work, we propose integrating these seemingly distinct robot control approaches to uncover a common data representation of social actions defining social expression by a robot. We demonstrate the value of integrating an authoring system, teleoperation interface, and robot planning system by integrating instances of these systems for robot storytelling. By relying on an integrated system, domain experts can define behaviors through end-user interfaces that teleoperators and autonomous robot programmers can use directly thus providing a cohesive expert-driven robot system.",
   "links": {
-    "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/31815",
+    "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/31815/33982",
     "doi": "https://doi.org/10.1609/aaaiss.v4i1.31815"
   },
   "bibtex": "@inproceedings{elbeleidy2024agreeing,\n  author    = {Elbeleidy, Saad and Wilson, Jason R.},\n  title     = {Agreeing to Disagree: Translating Representations to Uncover a Unified Representation for Social Robot Actions},\n  booktitle = {Proceedings of the AAAI Symposium Series},\n  volume    = {4},\n  number    = {1},\n  year      = {2024},\n  pages     = {346--352},\n  doi       = {10.1609/aaaiss.v4i1.31815}\n}",

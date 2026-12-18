@@ -35,6 +35,7 @@ export interface Publication {
   year: number
   category: PublicationCategory
   topics: PublicationTopic[]
+  abstract?: string
   links: PublicationLinks
   bibtex: string
   order?: number

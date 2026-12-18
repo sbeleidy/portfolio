@@ -17,9 +17,11 @@
   "topics": [
     "Machine Learning"
   ],
+  "abstract": "Incomplete or inconsistent temporal neuroimaging records of patients over time pose a major challenge to accurately predict clinical scores for diagnosing Alzheimer's Disease (AD). In this paper, we present an unsupervised method to learn enriched imaging biomarker representations that can simultaneously capture the information conveyed by all the baseline neuroimaging measures and the progressive variations of the available follow-up measurements of every participant. Our experiments on the Alzheimer's Disease Neuroimaging Initiative (ADNI) dataset show improved performance in predicting cognitive outcomes thereby demonstrating the effectiveness of our proposed method.",
   "links": {
     "studyPage": "http://minds.mines.edu/people/saad",
-    "doi": "https://doi.org/10.1007/978-3-030-32251-9_16"
+    "doi": "https://doi.org/10.1007/978-3-030-32251-9_16",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-030-32251-9_16.pdf"
   },
   "bibtex": "@inproceedings{lu2019improved,\n  author    = {Lu, Lyujian and Elbeleidy, Saad and Baker, Lauren and Wang, Hua and Huang, Heng and Shen, Li},\n  title     = {Improved Prediction of Cognitive Outcomes via Globally Aligned Imaging Biomarker Enrichments Over Progressions},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention (MICCAI 2019)},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {11767},\n  year      = {2019},\n  pages     = {140--148},\n  doi       = {10.1007/978-3-030-32251-9_16}\n}",
   "order": 26

@@ -15,8 +15,10 @@
     "End-User Authoring",
     "Teleoperation & Care Wizards"
   ],
+  "abstract": "End-user development (EUD) in Human-Robot Interaction (HRI) aims to expand access and applicability of robotics by allowing people with minimal robotics expertise to use and benefit from robots. To develop these systems, HRI researchers often rely on human-centered design methods that focus on the robot user. These design methods justifiably center robot users as the ones for whom to design. However, focusing solely on the user can miss the bigger picture of resources, dependencies, and other people involved in the process. Recent research in teleoperated Socially Assistive Robots suggests that authoring tasks in preparation may be performed through invisible labor. This highlights the need for researchers to consider and design for the bigger picture of their robots' impact. Service design methods such as service blueprinting support designers in outlining the bigger picture of any system. In this paper, we use teleoperated Socially Assistive Robotics as a case study for End User Development of Teleoperated Robots. We use service blueprinting of our use case to outline the visible and invisible layers of End User Development of Teleoperated Robots and present preliminary results. Our service blueprint highlights the different roles that users can take on and defines various capabilities needed to support a smooth delivery of robot interactions.",
   "links": {
-    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hriws/"
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2024hriws/",
+    "pdf": "https://www.researchgate.net/publication/379023300_A_Preliminary_Multi-Level_Service_Blueprint_of_End-User_Development_in_Teleoperated_Socially_Assistive_Robots"
   },
   "bibtex": "@inproceedings{elbeleidy2024service,\n  author    = {Elbeleidy, Saad and Bejarano, Alexandra and Williams, Tom},\n  title     = {A Preliminary Multi-Level Service Blueprint of Robot End-User Development in Socially Assistive Robots},\n  booktitle = {HRI Workshop on End-User Development for Human-Robot Interaction (EUD4HRI)},\n  year      = {2024}\n}",
   "order": 10

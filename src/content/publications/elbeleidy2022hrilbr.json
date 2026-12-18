@@ -15,9 +15,11 @@
   "topics": [
     "Teleoperation & Care Wizards"
   ],
+  "abstract": "Socially Assistive Robots are effective at supporting autistic children in a variety of different therapies. Therapists can control the robots' motions and verbalizations to engage children and deliver therapeutic interventions based on their needs. We present teleoperation capabilities to support therapists in customizing therapy to their clients' needs. Specifically, we introduce a documentation sidebar that aims to prime therapists using their clients' documented needs, and a session summary report that helps therapists reflect on the session with the child. We present preliminary designs for these capabilities and describe future work to build upon them.",
   "links": {
-    "studyPage": "https://www.researchgate.net/publication/357975651_Robot_Teleoperation_Interfaces_for_Customized_Therapy_for_Autistic_Children",
-    "doi": "https://doi.org/10.1109/HRI53351.2022.9889593"
+    "studyPage": "https://mirrorlab.mines.edu/publications/elbeleidy2022hrilbr/",
+    "doi": "https://doi.org/10.1109/HRI53351.2022.9889593",
+    "pdf": "https://www.researchgate.net/publication/357975651_Robot_Teleoperation_Interfaces_for_Customized_Therapy_for_Autistic_Children"
   },
   "bibtex": "@inproceedings{elbeleidy2022robot,\n  author    = {Elbeleidy, Saad and Jadhav, Aryaman and Liu, Dan and Williams, Tom},\n  title     = {Robot Teleoperation Interfaces for Customized Therapy for Autistic Children},\n  booktitle = {2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI)},\n  year      = {2022},\n  pages     = {750--753},\n  doi       = {10.1109/HRI53351.2022.9889593}\n}",
   "order": 16

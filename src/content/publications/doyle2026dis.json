@@ -15,10 +15,12 @@
     "Humanoid Adoption",
     "Expressive Faces"
   ],
+  "abstract": "Humanoid robots are increasingly expected to be designed to interact in diverse social contexts. Yet, recent commercial prototypes often omit expressive communication features, such as faces and gestures. This disconnect raises questions about how communication modalities are actually selected for real-world deployment. In this study, we interviewed 12 industry decision-makers involved in humanoid robot development to examine the factors that guide their design adoption choices. Our findings show that technical feasibility, cost, safety, reliability, and organizational priorities frequently outweigh the benefits of communication modalities. By highlighting where practitioner considerations align with or diverge from established design research, this study offers a grounded, industry-facing perspective on the design of humanoid communication. Interpreting our findings, we present a conceptual framework to guide design researchers in understanding decision-making for product development in industry contexts.",
   "links": {
     "paperSite": "https://peerbots.github.io/paper-humanoid-communication-adoption-factors/",
     "studyPage": "https://vizij.ai/research/peerbots-fellowship-1/",
-    "doi": "https://doi.org/10.1145/3800645.3812900"
+    "doi": "https://doi.org/10.1145/3800645.3812900",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3800645.3812900"
   },
   "bibtex": "@inproceedings{doyle2026analyzing,\n  author    = {Doyle, Dylan Thomas and Mead, Ross and Elbeleidy, Saad},\n  title     = {Analyzing Adoption Factors for Humanoid Robot Communication Features in Industry Contexts},\n  booktitle = {Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS '26)},\n  year      = {2026},\n  pages     = {317--331},\n  doi       = {10.1145/3800645.3812900}\n}",
   "order": 1
