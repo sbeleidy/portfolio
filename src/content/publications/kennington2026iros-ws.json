@@ -1,0 +1,24 @@
+{
+  "id": "kennington2026iros-ws",
+  "title": "Towards an Extensible Benchmark for Spoken Dialogue with Social Robots",
+  "type": "workshop-paper",
+  "authors": [
+    "Casey Kennington",
+    "Ross Mead",
+    "Saad Elbeleidy",
+    "Jesse Thomason"
+  ],
+  "venue": "IROS ’26 Workshop on Human-Robot Dialogue (arXiv:2610.08733)",
+  "venueShort": "IROS Workshop",
+  "year": 2026,
+  "category": "hri",
+  "topics": [
+    "Dialogue & Norms"
+  ],
+  "links": {
+    "pdf": "https://arxiv.org/pdf/2610.08733",
+    "doi": "https://doi.org/10.48550/arXiv.2610.08733"
+  },
+  "bibtex": "@inproceedings{kennington2026extensible,\n  author        = {Kennington, Casey and Mead, Ross and Elbeleidy, Saad and Thomason, Jesse},\n  title         = {Towards an Extensible Benchmark for Spoken Dialogue with Social Robots},\n  booktitle     = {IROS 2026 Workshop on Human-Robot Dialogue},\n  year          = {2026},\n  eprint        = {2610.08733},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.RO},\n  doi           = {10.48550/arXiv.2610.08733}\n}",
+  "order": 0
+}
