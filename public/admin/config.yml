@@ -22,6 +22,7 @@ singletons:
     fields:
       - { name: name, label: Full Name, widget: string }
       - { name: greeting, label: Homepage Greeting, widget: string }
+      - { name: headline, label: Headline / Summary Title, widget: string, required: false }
       - { name: portrait, label: Portrait Photo, widget: image }
       - { name: location, label: Location, widget: string }
       - { name: siteUrl, label: Site URL, widget: string }

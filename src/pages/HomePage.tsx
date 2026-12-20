@@ -19,6 +19,11 @@ export function HomePage() {
           <h1 className="text-2xl sm:text-3xl font-medium tracking-tight text-neutral-950">
             {profile.greeting}
           </h1>
+          {profile.headline && (
+            <p className="mt-1 text-sm sm:text-base text-neutral-500">
+              {profile.headline}
+            </p>
+          )}
         </div>
       </header>
 

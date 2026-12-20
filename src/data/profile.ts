@@ -13,6 +13,7 @@ export interface LanguageItem {
 export interface ProfileData {
   name: string
   greeting: string
+  headline?: string
   portrait: string
   location: string
   siteUrl: string
