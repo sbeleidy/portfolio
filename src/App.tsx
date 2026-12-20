@@ -17,7 +17,7 @@ export const routeMeta: Record<string, RouteMeta> = {
   '/': {
     title: 'Saad Elbeleidy',
     description:
-      'Software engineer, Human-Robot Interaction researcher, Executive Director at Peerbots, Deputy Executive Director at Semio Community, Researcher at Semio AI, and consultant for for-profit and non-profit organizations.',
+      'Human-Centered Robotics & Technology Executive. Executive Director at Peerbots, Deputy Executive Director at Semio Community, Researcher at Semio AI, and consultant for for-profit and non-profit organizations.',
   },
   '/cv': {
     title: 'CV — Saad Elbeleidy',
