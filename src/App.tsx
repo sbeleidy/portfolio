@@ -56,16 +56,37 @@ export function getMetaForPath(pathname: string): RouteMeta {
   return routeMeta[normalized] ?? fallbackMeta
 }
 
+const SITE_URL = 'https://saad.phd'
+
+function setMetaContent(selector: string, content: string) {
+  const el = document.querySelector(selector)
+  if (el) {
+    el.setAttribute('content', content)
+  }
+}
+
 export function App() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    const meta = getMetaForPath(pathname)
+    const normalized = pathname === '/' ? '/' : pathname.replace(/\/+$/, '')
+    const meta = getMetaForPath(normalized)
+    const canonicalUrl =
+      normalized === '/' ? `${SITE_URL}/` : `${SITE_URL}${normalized}`
+
     document.title = meta.title
-    const desc = document.querySelector('meta[name="description"]')
-    if (desc) {
-      desc.setAttribute('content', meta.description)
+    setMetaContent('meta[name="description"]', meta.description)
+    setMetaContent('meta[property="og:url"]', canonicalUrl)
+    setMetaContent('meta[property="og:title"]', meta.title)
+    setMetaContent('meta[property="og:description"]', meta.description)
+    setMetaContent('meta[name="twitter:title"]', meta.title)
+    setMetaContent('meta[name="twitter:description"]', meta.description)
+
+    const canonical = document.querySelector('link[rel="canonical"]')
+    if (canonical) {
+      canonical.setAttribute('href', canonicalUrl)
     }
+
     window.scrollTo(0, 0)
   }, [pathname])
 

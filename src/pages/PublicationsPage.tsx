@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { Layout } from '../components/Layout'
 import { SubpageHeader } from '../components/SubpageHeader'
 import { CheckIcon, CopyIcon } from '../components/Icons'
@@ -219,13 +219,35 @@ function PublicationRow({ pub }: { pub: Publication }) {
   )
 }
 
+const allTopics: PublicationTopic[] = [...hriTopics, 'Machine Learning']
+const hriYearSet = new Set(
+  publications.filter((p) => p.category === 'hri').map((p) => p.year)
+)
+const allYearSet = new Set(publications.map((p) => p.year))
+
+function parseTopicParam(raw: string | null): PublicationTopic | 'All' {
+  if (!raw) return 'All'
+  const lower = raw.trim().toLowerCase()
+  return allTopics.find((t) => t.toLowerCase() === lower) ?? 'All'
+}
+
+function parseYearParam(raw: string | null): number | 'All' {
+  if (!raw) return 'All'
+  const num = Number(raw)
+  return Number.isInteger(num) && allYearSet.has(num) ? num : 'All'
+}
+
 export function PublicationsPage() {
-  const [includeEarlierMl, setIncludeEarlierMl] = useState(false)
-  const [selectedTopic, setSelectedTopic] = useState<PublicationTopic | 'All'>(
-    'All'
-  )
-  const [selectedType, setSelectedType] = useState<string>('All')
-  const [selectedYear, setSelectedYear] = useState<number | 'All'>('All')
+  const [searchParams, setSearchParams] = useSearchParams()
+
+  const rawTopic = parseTopicParam(searchParams.get('topic'))
+  const rawYear = parseYearParam(searchParams.get('year'))
+  const mlParam = searchParams.get('ml')
+  const includeEarlierMl =
+    mlParam === '1' ||
+    mlParam === 'true' ||
+    rawTopic === 'Machine Learning' ||
+    (rawYear !== 'All' && !hriYearSet.has(rawYear))
 
   const mlCount = useMemo(
     () => publications.filter((p) => p.category === 'ml').length,
@@ -244,7 +266,7 @@ export function PublicationsPage() {
   }, [basePublications])
 
   const availableTopics = useMemo<PublicationTopic[]>(() => {
-    return includeEarlierMl ? [...hriTopics, 'Machine Learning'] : hriTopics
+    return includeEarlierMl ? allTopics : hriTopics
   }, [includeEarlierMl])
 
   const availableTypes = useMemo<PublicationType[]>(() => {
@@ -256,6 +278,62 @@ export function PublicationsPage() {
       .map((id) => ({ id, label: id, shortLabel: id }))
     return [...ordered, ...extras]
   }, [basePublications])
+
+  const selectedTopic: PublicationTopic | 'All' =
+    rawTopic !== 'All' && availableTopics.includes(rawTopic) ? rawTopic : 'All'
+
+  const selectedType = useMemo(() => {
+    const raw = searchParams.get('type')
+    if (!raw) return 'All'
+    const lower = raw.trim().toLowerCase()
+    const match = availableTypes.find((t) => t.id.toLowerCase() === lower)
+    return match ? match.id : 'All'
+  }, [searchParams, availableTypes])
+
+  const selectedYear: number | 'All' =
+    rawYear !== 'All' && availableYears.includes(rawYear) ? rawYear : 'All'
+
+  function updateFilters(updates: {
+    topic?: PublicationTopic | 'All'
+    type?: string
+    year?: number | 'All'
+    ml?: boolean
+  }) {
+    const next = new URLSearchParams(searchParams)
+    if (updates.topic !== undefined) {
+      if (updates.topic === 'All') next.delete('topic')
+      else next.set('topic', updates.topic)
+    }
+    if (updates.type !== undefined) {
+      if (updates.type === 'All') next.delete('type')
+      else next.set('type', updates.type)
+    }
+    if (updates.year !== undefined) {
+      if (updates.year === 'All') next.delete('year')
+      else next.set('year', String(updates.year))
+    }
+    if (updates.ml !== undefined) {
+      if (updates.ml) next.set('ml', '1')
+      else next.delete('ml')
+    }
+    setSearchParams(next, { replace: true })
+  }
+
+  function setSelectedTopic(topic: PublicationTopic | 'All') {
+    updateFilters({ topic })
+  }
+
+  function setSelectedType(type: string) {
+    updateFilters({ type })
+  }
+
+  function setSelectedYear(year: number | 'All') {
+    updateFilters({ year })
+  }
+
+  function handleResetFilters() {
+    updateFilters({ topic: 'All', type: 'All', year: 'All' })
+  }
 
   const filteredPublications = useMemo(() => {
     return basePublications.filter((pub) => {
@@ -312,13 +390,11 @@ export function PublicationsPage() {
   }, [filteredPublications])
 
   function handleToggleEarlierMl() {
-    setIncludeEarlierMl((prev) => {
-      const next = !prev
-      if (!next && selectedTopic === 'Machine Learning') {
-        setSelectedTopic('All')
-      }
-      setSelectedYear('All')
-      return next
+    const nextMl = !includeEarlierMl
+    updateFilters({
+      ml: nextMl,
+      topic: !nextMl && selectedTopic === 'Machine Learning' ? 'All' : undefined,
+      year: 'All',
     })
   }
 
@@ -436,11 +512,7 @@ export function PublicationsPage() {
           No publications match the current filter.{' '}
           <button
             type="button"
-            onClick={() => {
-              setSelectedTopic('All')
-              setSelectedType('All')
-              setSelectedYear('All')
-            }}
+            onClick={handleResetFilters}
             className="prose-link cursor-pointer"
           >
             Reset filters

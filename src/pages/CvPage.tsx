@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { Layout } from '../components/Layout'
 import { SubpageHeader } from '../components/SubpageHeader'
 import { PrinterIcon } from '../components/Icons'
@@ -11,9 +12,27 @@ import {
 } from '../data/experience'
 import { profile } from '../data/profile'
 
+function parseLensParam(raw: string | null): ExperienceLens | 'All' {
+  if (!raw) return 'All'
+  const lower = raw.trim().toLowerCase()
+  const match = experienceLenses.find((lens) => lens.toLowerCase() === lower)
+  return match ?? 'All'
+}
+
 export function CvPage() {
-  const [activeLens, setActiveLens] = useState<ExperienceLens | 'All'>('All')
+  const [searchParams, setSearchParams] = useSearchParams()
+  const activeLens = parseLensParam(searchParams.get('lens'))
   const [expandedIds, setExpandedIds] = useState<Set<string>>(() => new Set())
+
+  function setActiveLens(lens: ExperienceLens | 'All') {
+    const next = new URLSearchParams(searchParams)
+    if (lens === 'All') {
+      next.delete('lens')
+    } else {
+      next.set('lens', lens)
+    }
+    setSearchParams(next, { replace: true })
+  }
 
   const visibleExperiences = useMemo(
     () => experiences.filter((item) => !item.hidden),

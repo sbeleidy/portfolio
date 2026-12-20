@@ -1,11 +1,12 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { Layout } from '../components/Layout'
 import { SubpageHeader } from '../components/SubpageHeader'
 import { profile } from '../data/profile'
 import { talks, type TalkKind } from '../data/talks'
 
 export function TalksPage() {
-  const [selectedKind, setSelectedKind] = useState<TalkKind | 'All'>('All')
+  const [searchParams, setSearchParams] = useSearchParams()
 
   const visibleTalks = useMemo(
     () => talks.filter((item) => !item.hidden),
@@ -19,6 +20,23 @@ export function TalksPage() {
     }
     return Array.from(seen)
   }, [visibleTalks])
+
+  const selectedKind = useMemo<TalkKind | 'All'>(() => {
+    const raw = searchParams.get('kind')
+    if (!raw) return 'All'
+    const lower = raw.trim().toLowerCase()
+    return availableKinds.find((k) => k.toLowerCase() === lower) ?? 'All'
+  }, [searchParams, availableKinds])
+
+  function setSelectedKind(kind: TalkKind | 'All') {
+    const next = new URLSearchParams(searchParams)
+    if (kind === 'All') {
+      next.delete('kind')
+    } else {
+      next.set('kind', kind)
+    }
+    setSearchParams(next, { replace: true })
+  }
 
   const filteredTalks = useMemo(() => {
     if (selectedKind === 'All') return visibleTalks

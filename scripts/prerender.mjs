@@ -24,23 +24,39 @@ function escapeHtmlAttr(value) {
   return value.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 }
 
+const siteUrl = 'https://saad.phd'
+
+function canonicalForRoute(routeUrl) {
+  return routeUrl === '/' ? `${siteUrl}/` : `${siteUrl}${routeUrl}`
+}
+
 for (const route of routes) {
   const { html, title, description } = render(route.url)
   const safeTitle = escapeHtmlAttr(title)
   const safeDescription = escapeHtmlAttr(description)
+  const isNotFound = route.url === '/404'
+  const canonicalUrl = canonicalForRoute(isNotFound ? '/' : route.url)
+  const robotsTag = isNotFound
+    ? '<meta name="robots" content="noindex" />'
+    : ''
 
   const page = template
-    .replace(
-      /<!--app-title-->[\s\S]*?<!--\/app-title-->/,
-      safeTitle
-    )
+    .replace(/<!--app-title-->[\s\S]*?<!--\/app-title-->/, safeTitle)
     .replace(
       /<!--app-description-->[\s\S]*?<!--\/app-description-->/,
       safeDescription
     )
+    .replace('<!--robots-meta-->', robotsTag)
+    .replace(/<!--canonical-url-->[\s\S]*?<!--\/canonical-url-->/, canonicalUrl)
+    .replace(/<!--og-url-->[\s\S]*?<!--\/og-url-->/, canonicalUrl)
     .replace(/<!--og-title-->[\s\S]*?<!--\/og-title-->/, safeTitle)
     .replace(
       /<!--og-description-->[\s\S]*?<!--\/og-description-->/,
+      safeDescription
+    )
+    .replace(/<!--twitter-title-->[\s\S]*?<!--\/twitter-title-->/, safeTitle)
+    .replace(
+      /<!--twitter-description-->[\s\S]*?<!--\/twitter-description-->/,
       safeDescription
     )
     .replace('<!--app-html-->', html)
