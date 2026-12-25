@@ -103,6 +103,35 @@ singletons:
           - { name: label, label: Area Name, widget: string }
           - { name: description, label: Description, widget: text }
 
+  - name: speaker_kit
+    label: Speaker Bio & Headshot Kit
+    icon: badge
+    description: 'Collapsed bio & headshot kit shown on /talks (also linkable directly via /talks#speaker-kit) for conference organizers, podcast hosts, and event pages.'
+    file: src/content/speaker-kit.json
+    fields:
+      - name: shortBio
+        label: Short Bio (~50–60 words)
+        widget: text
+        hint: 'Third-person bio for conference programs, panel blurbs, and podcast intros. Shown on /talks with a one-click Copy button.'
+      - name: longBio
+        label: Full Bio (~130–160 words)
+        widget: text
+        hint: 'Third-person bio for keynote pages, event websites, and organizer bios. Use a blank line between paragraphs.'
+      - name: headshot
+        label: High-Resolution Headshot
+        widget: image
+        hint: 'Full-resolution portrait offered as a direct download for event organizers (separate from the smaller homepage avatar).'
+      - name: headshotFilename
+        label: Download Filename
+        widget: string
+        default: saad-elbeleidy-headshot.jpg
+        hint: 'Filename saved when someone clicks "Download headshot".'
+      - name: headshotCredit
+        label: Photo Credit / Usage Note (Optional)
+        widget: string
+        required: false
+        hint: 'Optional photo credit or usage note displayed beside the headshot download link.'
+
 collections:
   - name: experience
     label: Experience (CV)

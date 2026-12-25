@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { Layout } from '../components/Layout'
 import { SubpageHeader } from '../components/SubpageHeader'
 import { CheckIcon, CopyIcon } from '../components/Icons'
+import { copyTextToClipboard } from '../utils/clipboard'
 import {
   formatVenueBadge,
   hriTopics,
@@ -21,31 +22,6 @@ function formatAuthor(author: string) {
     )
   }
   return <span>{author}</span>
-}
-
-async function copyTextToClipboard(text: string): Promise<boolean> {
-  if (navigator.clipboard?.writeText) {
-    try {
-      await navigator.clipboard.writeText(text)
-      return true
-    } catch {
-      // Fall through to textarea fallback
-    }
-  }
-  try {
-    const textarea = document.createElement('textarea')
-    textarea.value = text
-    textarea.setAttribute('readonly', '')
-    textarea.style.position = 'fixed'
-    textarea.style.opacity = '0'
-    document.body.appendChild(textarea)
-    textarea.select()
-    const ok = document.execCommand('copy')
-    document.body.removeChild(textarea)
-    return ok
-  } catch {
-    return false
-  }
 }
 
 function PublicationRow({ pub }: { pub: Publication }) {

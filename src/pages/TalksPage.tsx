@@ -1,12 +1,46 @@
-import { useMemo } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { useEffect, useMemo, useState } from 'react'
+import { useLocation, useSearchParams } from 'react-router-dom'
 import { Layout } from '../components/Layout'
 import { SubpageHeader } from '../components/SubpageHeader'
+import { CheckIcon, CopyIcon } from '../components/Icons'
 import { profile } from '../data/profile'
+import { speakerKit } from '../data/speakerKit'
 import { talks, type TalkKind } from '../data/talks'
+import { copyTextToClipboard } from '../utils/clipboard'
+
+function countWords(text: string): number {
+  const trimmed = text.trim()
+  return trimmed ? trimmed.split(/\s+/).length : 0
+}
 
 export function TalksPage() {
   const [searchParams, setSearchParams] = useSearchParams()
+  const { hash } = useLocation()
+  const [showKit, setShowKit] = useState(false)
+  const [copiedBio, setCopiedBio] = useState<'short' | 'long' | null>(null)
+
+  useEffect(() => {
+    if (hash === '#speaker-kit') {
+      setShowKit(true)
+    }
+  }, [hash])
+
+  const hasSpeakerKit = Boolean(
+    speakerKit.shortBio.trim() ||
+      speakerKit.longBio.trim() ||
+      speakerKit.headshot
+  )
+
+  async function handleCopyBio(which: 'short' | 'long', text: string) {
+    const ok = await copyTextToClipboard(text)
+    if (ok) {
+      setCopiedBio(which)
+      window.setTimeout(
+        () => setCopiedBio((prev) => (prev === which ? null : prev)),
+        1800
+      )
+    }
+  }
 
   const visibleTalks = useMemo(
     () => talks.filter((item) => !item.hidden),
@@ -50,18 +84,126 @@ export function TalksPage() {
         subtitle="Invited talks, contributed presentations, panels, tutorials, and guest lectures."
       />
 
-      <p className="mb-8 text-sm leading-relaxed text-neutral-600">
-        Interested in having me speak, run a workshop, or join a panel?{' '}
-        <a
-          href={profile.bookingUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="prose-link"
-        >
-          Book time with me ↗
-        </a>
-        .
-      </p>
+      <div id="speaker-kit" className="mb-8">
+        <p className="text-sm leading-relaxed text-neutral-600">
+          Interested in having me speak, run a workshop, or join a panel?{' '}
+          <a
+            href={profile.bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="prose-link"
+          >
+            Book time with me ↗
+          </a>
+          .
+          {hasSpeakerKit && (
+            <>
+              {' '}
+              <button
+                type="button"
+                aria-expanded={showKit}
+                aria-controls="speaker-kit-panel"
+                onClick={() => setShowKit((v) => !v)}
+                className="text-neutral-500 hover:text-neutral-950 underline underline-offset-4 decoration-neutral-300 hover:decoration-neutral-900 transition-colors cursor-pointer"
+              >
+                {showKit
+                  ? 'Hide speaker bio & headshot'
+                  : 'Speaker bio & headshot'}
+              </button>
+            </>
+          )}
+        </p>
+
+        {showKit && hasSpeakerKit && (
+          <div
+            id="speaker-kit-panel"
+            className="mt-4 p-4 sm:p-5 bg-neutral-50 border border-neutral-200 rounded space-y-5"
+          >
+            {speakerKit.shortBio.trim() && (
+              <div>
+                <div className="flex items-center justify-between gap-3 mb-1.5">
+                  <span className="text-xs font-mono text-neutral-500">
+                    Short bio · {countWords(speakerKit.shortBio)} words
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => handleCopyBio('short', speakerKit.shortBio)}
+                    className="inline-flex items-center gap-1 text-xs text-neutral-500 hover:text-neutral-950 transition-colors cursor-pointer"
+                  >
+                    {copiedBio === 'short' ? <CheckIcon /> : <CopyIcon />}
+                    <span>{copiedBio === 'short' ? 'Copied' : 'Copy'}</span>
+                  </button>
+                </div>
+                <p className="text-sm leading-relaxed text-neutral-700 whitespace-pre-line">
+                  {speakerKit.shortBio}
+                </p>
+              </div>
+            )}
+
+            {speakerKit.longBio.trim() && (
+              <div className="pt-4 border-t border-neutral-200">
+                <div className="flex items-center justify-between gap-3 mb-1.5">
+                  <span className="text-xs font-mono text-neutral-500">
+                    Full bio · {countWords(speakerKit.longBio)} words
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => handleCopyBio('long', speakerKit.longBio)}
+                    className="inline-flex items-center gap-1 text-xs text-neutral-500 hover:text-neutral-950 transition-colors cursor-pointer"
+                  >
+                    {copiedBio === 'long' ? <CheckIcon /> : <CopyIcon />}
+                    <span>{copiedBio === 'long' ? 'Copied' : 'Copy'}</span>
+                  </button>
+                </div>
+                <p className="text-sm leading-relaxed text-neutral-700 whitespace-pre-line">
+                  {speakerKit.longBio}
+                </p>
+              </div>
+            )}
+
+            {speakerKit.headshot && (
+              <div className="pt-4 border-t border-neutral-200 flex items-center gap-4">
+                <img
+                  src={speakerKit.headshot}
+                  alt={profile.name}
+                  width={56}
+                  height={56}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-14 h-14 rounded-full object-cover shrink-0 border border-neutral-200"
+                />
+                <div className="min-w-0">
+                  <p className="text-xs font-mono text-neutral-500">
+                    High-resolution headshot
+                  </p>
+                  <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+                    <a
+                      href={speakerKit.headshot}
+                      download={speakerKit.headshotFilename}
+                      className="prose-link"
+                    >
+                      Download JPG ↓
+                    </a>
+                    <a
+                      href={speakerKit.headshot}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-neutral-500 hover:text-neutral-950 transition-colors"
+                    >
+                      Open full image ↗
+                    </a>
+                  </div>
+                  {speakerKit.headshotCredit && (
+                    <p className="mt-1 text-xs text-neutral-500">
+                      {speakerKit.headshotCredit}
+                    </p>
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
 
       {availableKinds.length > 1 && (
         <div
